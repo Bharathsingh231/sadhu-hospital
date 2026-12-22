@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | Sadhu Hospital</title>
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body data-prefix="./" class="min-h-screen bg-white text-warm-800 antialiased">
+  <header class="sticky top-0 z-40 border-b border-warm-200/80 bg-white/95 shadow-sm backdrop-blur-md">
+    <div class="bg-brand-dark text-xs text-emerald-100">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-white"><span class="h-1.5 w-1.5 rounded-full bg-saffron"></span>Kachiguda, Hyderabad · Surgery, ICU &amp; Rehabilitation</span>
+          <a data-contact="landline" href="tel:+914029345566" class="hidden hover:text-amber-300 sm:inline">+91 40 2934 5566</a>
+          <a data-contact="mobile" href="tel:+919963225333" class="hidden hover:text-amber-300 md:inline">+91 99632 25333</a>
+        </div>
+        <div class="flex rounded-md border border-white/15 bg-white/10 p-0.5 text-[11px]">
+          <button type="button" data-lang-btn="en" class="rounded bg-saffron px-2 py-0.5 font-bold text-brand-dark">EN</button>
+          <button type="button" data-lang-btn="hi" class="px-2 py-0.5 text-emerald-100 hover:text-white">हिन्दी</button>
+          <button type="button" data-lang-btn="te" class="px-2 py-0.5 text-emerald-100 hover:text-white">తెలుగు</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-3.5 sm:px-6">
+      <a href="./index.html" class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+        <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:48px;height:48px">
+          <img src="./images/sadhu-emblem.png" alt="Sadhu Hospital Emblem" class="h-full w-full object-contain p-0.5" />
+        </div>
+        <div>
+          <div class="text-lg font-extrabold leading-tight tracking-tight text-brand-dark sm:text-xl">Sadhu <span class="text-brand">Hospital</span></div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.14em] text-saffron-deep">Surgery · ICU · Rehab</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 xl:flex" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="home" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition bg-brand-light text-brand-deep">Home</a><a href="./about.html" data-i18n="about" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">About</a><a href="./specialties.html" data-i18n="specialties" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Facilities</a><a href="./blog.html" data-i18n="blog" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Blog</a><a href="./contact.html" data-i18n="contact" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Contact</a>
+        <a href="./operate.html" data-i18n="operate" class="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-saffron/40 bg-saffron-soft px-3.5 py-2 text-xs font-bold text-saffron-deep transition hover:bg-saffron hover:text-white">Operate at Sadhu</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <button id="globalSearchBtn" type="button" aria-label="Search" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 hover:bg-brand-light/70">🔍</button>
+        <a href="./emergency.html" data-i18n="emergency" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-emergency px-3.5 py-2.5 text-xs font-bold uppercase tracking-wide text-white shadow-sm hover:bg-emergency-deep sm:inline-flex">Emergency</a>
+        <a href="./book.html" data-i18n="book" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-brand px-4 py-2.5 text-xs font-bold text-white shadow-soft hover:bg-brand-deep md:inline-flex">Book Visit</a>
+        <button id="menuBtn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 xl:hidden" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-warm-200 bg-white xl:hidden">
+      <div class="grid gap-1 px-4 py-4">
+        <a href="./operate.html" class="mb-2 rounded-xl bg-saffron px-4 py-3 text-center text-sm font-bold text-white">Operate at Sadhu (Open OT Slots)</a>
+        <a href="./index.html" data-i18n="home" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Home</a><a href="./about.html" data-i18n="about" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">About</a><a href="./specialties.html" data-i18n="specialties" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Facilities</a><a href="./blog.html" data-i18n="blog" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Blog</a><a href="./contact.html" data-i18n="contact" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Contact</a>
+        <div class="mt-3 grid grid-cols-2 gap-2 border-t border-warm-200 pt-3">
+          <a href="./emergency.html" class="rounded-xl bg-emergency px-3 py-2.5 text-center text-sm font-bold text-white">Emergency</a>
+          <a href="./book.html" class="rounded-xl bg-brand px-3 py-2.5 text-center text-sm font-bold text-white">Book Visit</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchModal" class="modal-backdrop">
+    <div class="w-full max-w-xl overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-warm-200 px-4 py-3">
+        <span>🔍</span>
+        <input id="searchInput" type="text" placeholder="Search departments, treatments or doctors..." class="w-full text-sm outline-none" />
+        <button id="searchClose" type="button" class="rounded-lg px-2 py-1 text-xs font-bold hover:bg-warm-100">✕</button>
+      </div>
+      <div id="searchResults" class="max-h-80 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <main>
+<section class="relative overflow-hidden border-b border-warm-200 bg-brand-dark text-white">
+  <div class="absolute inset-0">
+    <img src="images/homehero1.jpeg" alt="Sadhu Hospital clinical team" class="h-full w-full object-cover object-center opacity-40" />
+    <div class="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-deep/85 to-brand-dark/55"></div>
+  </div>
+  <div class="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12">
+    <div class="lg:col-span-7">
+      <div class="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-100">Kachiguda, Hyderabad · Surgery · ICU · Rehabilitation</div>
+      <h1 class="mt-5 text-3xl font-bold leading-tight tracking-tight text-white sm:text-5xl">Surgery, critical care and recovery under one roof.</h1>
+      <p class="mt-5 max-w-2xl text-base leading-relaxed text-emerald-50/90 sm:text-lg">Day-care surgical theatres, 24/7 ventilator ICU and structured rehabilitation — designed around calm, transparent patient care and verified visiting surgeons.</p>
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a href="book.html" class="rounded-xl bg-white px-6 py-3.5 text-sm font-bold text-brand-deep shadow-lg hover:bg-brand-light">Book a Visit</a>
+        <a href="operate.html" class="rounded-xl border border-white/35 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/20">I’m a Surgeon</a>
+        <a href="emergency.html" class="rounded-xl bg-emergency px-5 py-3.5 text-sm font-bold text-white shadow-lg hover:bg-emergency-deep">24/7 Emergency</a>
+      </div>
+    </div>
+    <div class="lg:col-span-5">
+      <div class="overflow-hidden rounded-3xl border border-white/15 bg-white/10 p-3 backdrop-blur-md">
+        <img src="images/hospital-team(h).jpeg" alt="Sadhu Hospital reception" class="h-60 w-full rounded-2xl object-cover sm:h-72" />
+        <div class="grid grid-cols-3 gap-2 p-3 text-center">
+          <div class="rounded-xl bg-white/10 p-2.5"><div class="text-sm font-bold text-white">Day-Care OT</div><div class="text-[11px] text-emerald-100/80">Minor &amp; Major</div></div>
+          <div class="rounded-xl bg-white/10 p-2.5"><div class="text-sm font-bold text-white">24/7 ICU</div><div class="text-[11px] text-emerald-100/80">Ventilator Ready</div></div>
+          <div class="rounded-xl bg-white/10 p-2.5"><div class="text-sm font-bold text-white">Rehab Unit</div><div class="text-[11px] text-emerald-100/80">Post-Op &amp; Neuro</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPARTMENT FINDER -->
+<section id="department-finder" class="border-b border-warm-200 bg-warm-50 py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-widest text-brand">Department Finder</p>
+      <h2 class="mt-2 text-2xl font-bold text-warm-800 sm:text-3xl">Tap a body area to find the right department</h2>
+      <p class="mt-2 text-sm text-warm-600">Tap any body region to zoom in, peel back skin to reveal the skeleton, and explore specific parts like Eyes, Ear, Nose, Throat or Shoulder.</p>
+    </div>
+    <div class="grid items-center gap-8 lg:grid-cols-12">
+      <div class="flex flex-col items-center rounded-3xl border border-warm-200 bg-white p-5 shadow-soft lg:col-span-5">
+        <div class="mb-3 flex w-full items-center justify-between gap-2">
+          <span id="finderStatus" class="text-[11px] font-bold uppercase tracking-wider text-warm-600">Full Body View · Tap to Zoom</span>
+          <div class="flex items-center gap-1 rounded-lg border border-warm-200 bg-warm-50 p-0.5 text-[10px] font-bold">
+            <button data-layer="skin" class="layer-btn rounded-md bg-brand px-2 py-0.5 text-white">Skin</button>
+            <button data-layer="muscle" class="layer-btn rounded-md px-2 py-0.5 text-warm-600">Muscle</button>
+            <button data-layer="skeleton" class="layer-btn rounded-md px-2 py-0.5 text-warm-600">Skeleton</button>
+          </div>
+        </div>
+        <div class="flex h-[390px] w-full max-w-[300px] items-center justify-center overflow-hidden rounded-2xl border border-warm-200/80 bg-gradient-to-b from-brand-mist/60 to-white">
+          <svg id="bodySvg" viewBox="0 0 240 320" class="h-full w-full select-none zoom-svg">
+            <g id="layerSkin" style="opacity:1;transition:opacity 0.4s ease" fill="#EAF6EE" stroke="#0F7A3A" stroke-width="1.7" stroke-linejoin="round">
+              <ellipse cx="120" cy="39" rx="19" ry="22" />
+              <path d="M111 58 L111 69 C92 72, 76 80, 68 96 L52 170 C50 182, 60 186, 66 176 L80 120 L86 105 L86 176 L83 295 C83 306, 99 306, 102 294 L114 202 L126 202 L138 294 C141 306, 157 306, 157 295 L154 176 L154 105 L160 120 L174 176 C180 186, 190 182, 188 170 L172 96 C164 80, 148 72, 129 69 L129 58 Z" />
+            </g>
+            <g id="layerMuscle" style="opacity:0;transition:opacity 0.4s ease" fill="#C86D51" stroke="#9A422B" stroke-width="0.8" pointer-events="none">
+              <path d="M95 86 Q110 82 118 92 L118 112 Q102 114 92 104 Z" /><path d="M145 86 Q130 82 122 92 L122 112 Q138 114 148 104 Z" />
+              <rect x="106" y="116" width="12" height="14" rx="4" /><rect x="122" y="116" width="12" height="14" rx="4" />
+              <rect x="107" y="133" width="11" height="14" rx="4" /><rect x="122" y="133" width="11" height="14" rx="4" />
+              <ellipse cx="77" cy="86" rx="10" ry="11" /><ellipse cx="163" cy="86" rx="10" ry="11" />
+              <path d="M72 98 L64 128 L72 132 L81 101 Z" /><path d="M168 98 L176 128 L168 132 L159 101 Z" />
+              <path d="M94 186 Q104 184 111 198 L106 238 L94 238 Z" /><path d="M146 186 Q136 184 129 198 L134 238 L146 238 Z" />
+              <ellipse cx="98" cy="268" rx="6.5" ry="16" /><ellipse cx="142" cy="268" rx="6.5" ry="16" />
+            </g>
+            <g id="layerSkeleton" style="opacity:0;transition:opacity 0.4s ease" fill="none" stroke="#0C4A2A" stroke-linecap="round" stroke-linejoin="round" pointer-events="none">
+              <ellipse cx="120" cy="36" rx="16.5" ry="19.5" fill="#F8FCF9" stroke-width="1.4" />
+              <path d="M108 49 L110 58 C115 61, 125 61, 130 58 L132 49" fill="#F8FCF9" stroke-width="1.2" />
+              <circle cx="113" cy="35" r="3.4" fill="#0C4A2A" stroke="none" /><circle cx="127" cy="35" r="3.4" fill="#0C4A2A" stroke="none" />
+              <path d="M120 40 L118 45 L122 45 Z" fill="#0C4A2A" stroke="none" /><path d="M113 52 H127" stroke-width="0.9" opacity="0.65" />
+              <line x1="120" y1="60" x2="120" y2="162" stroke-width="3.6" stroke="#B7DBC3" />
+              <rect x="115" y="65.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="73.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="81.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="89.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="97.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="105.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="113.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="121.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="129.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="137.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="145.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/><rect x="115" y="153.8" width="10" height="4.4" rx="1.5" fill="#F8FCF9" stroke="#0C4A2A" stroke-width="0.9"/>
+              <path d="M118 76 Q98 71 78 79" stroke-width="2.4" /><path d="M122 76 Q142 71 162 79" stroke-width="2.4" />
+              <path d="M115 86 Q95 83 100 91 Q104 95 116 92" stroke-width="1.5"/><path d="M125 86 Q145 83 140 91 Q136 95 124 92" stroke-width="1.5"/><path d="M115 95 Q89 92 94 100 Q98 104 116 101" stroke-width="1.5"/><path d="M125 95 Q151 92 146 100 Q142 104 124 101" stroke-width="1.5"/><path d="M115 104 Q90 101 95 109 Q99 113 116 110" stroke-width="1.5"/><path d="M125 104 Q150 101 145 109 Q141 113 124 110" stroke-width="1.5"/><path d="M115 113 Q91 110 96 118 Q100 122 116 119" stroke-width="1.5"/><path d="M125 113 Q149 110 144 118 Q140 122 124 119" stroke-width="1.5"/><path d="M115 122 Q95 119 100 127 Q104 131 116 128" stroke-width="1.5"/><path d="M125 122 Q145 119 140 127 Q136 131 124 128" stroke-width="1.5"/><path d="M115 131 Q99 128 104 136 Q108 140 116 137" stroke-width="1.5"/><path d="M125 131 Q141 128 136 136 Q132 140 124 137" stroke-width="1.5"/>
+              <path d="M120 77 L120 120" stroke="#0C4A2A" stroke-width="2.6" />
+              <path d="M94 156 C88 148, 108 148, 120 160 C132 148, 152 148, 146 156 C152 174, 136 186, 127 180 L120 172 L113 180 C104 186, 88 174, 94 156 Z" fill="#F8FCF9" stroke-width="1.4" />
+              <circle cx="76" cy="83" r="4.8" fill="#F8FCF9" stroke-width="1.3"/><line x1="74" y1="88" x2="66" y2="128" stroke-width="3.2"/><circle cx="65" cy="132" r="3.6" fill="#F8FCF9" stroke-width="1.1"/><line x1="63" y1="136" x2="55" y2="174" stroke-width="2"/><line x1="67" y1="136" x2="60" y2="174" stroke-width="1.7"/><path d="M54 177 L49 188 M56 178 L54 190 M59 178 L59 190 M62 177 L64 187" stroke-width="1.2"/>
+              <circle cx="164" cy="83" r="4.8" fill="#F8FCF9" stroke-width="1.3"/><line x1="166" y1="88" x2="174" y2="128" stroke-width="3.2"/><circle cx="175" cy="132" r="3.6" fill="#F8FCF9" stroke-width="1.1"/><line x1="173" y1="136" x2="180" y2="174" stroke-width="1.7"/><line x1="177" y1="136" x2="185" y2="174" stroke-width="2"/><path d="M186 177 L191 188 M184 178 L186 190 M181 178 L181 190 M178 177 L176 187" stroke-width="1.2"/>
+              <circle cx="101" cy="182" r="4.5" fill="#F8FCF9" stroke-width="1.2"/><line x1="101" y1="187" x2="98" y2="236" stroke-width="3.6"/><ellipse cx="97" cy="242" rx="4.6" ry="5" fill="#F8FCF9" stroke-width="1.2"/><line x1="95" y1="247" x2="93" y2="290" stroke-width="2.4"/><line x1="100" y1="247" x2="98" y2="290" stroke-width="1.4"/><path d="M84 297 Q95 291 103 297 Z" fill="#F8FCF9" stroke-width="1.2"/>
+              <circle cx="139" cy="182" r="4.5" fill="#F8FCF9" stroke-width="1.2"/><line x1="139" y1="187" x2="142" y2="236" stroke-width="3.6"/><ellipse cx="143" cy="242" rx="4.6" ry="5" fill="#F8FCF9" stroke-width="1.2"/><line x1="145" y1="247" x2="147" y2="290" stroke-width="2.4"/><line x1="140" y1="247" x2="142" y2="290" stroke-width="1.4"/><path d="M137 297 Q145 291 156 297 Z" fill="#F8FCF9" stroke-width="1.2"/>
+            </g>
+            <g id="hotspotLayer"></g>
+          </svg>
+        </div>
+        <div class="mt-4 flex w-full items-center justify-center">
+          <button id="resetBodyBtn" type="button" class="inline-flex items-center gap-1.5 rounded-xl border border-warm-200 bg-warm-50 px-4 py-2 text-xs font-bold text-warm-600 transition hover:border-brand/40 hover:text-brand-deep">↺ Reset to Full Body View</button>
+        </div>
+      </div>
+      <div id="finderPanel" class="lg:col-span-7"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALTY GRID -->
+<section class="border-b border-warm-200 bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div><p class="text-xs font-bold uppercase tracking-widest text-brand">Clinical Departments</p><h2 class="mt-2 text-2xl font-bold text-warm-800 sm:text-3xl">Surgical specialties first, supported by ICU and rehabilitation</h2></div>
+      <a href="specialties.html" class="text-sm font-semibold text-brand hover:underline">View all departments →</a>
+    </div>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Major Day-Care</span><span class="text-xs text-warm-600">14 services</span></div><h3 class="mt-3 text-lg font-bold">General Surgery</h3><p class="mt-1.5 text-sm text-warm-600">Day-care and selected laparoscopic surgical procedures with dedicated OT and post-operative recovery.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/general-surgery.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=General%20Surgery" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">11 services</span></div><h3 class="mt-3 text-lg font-bold">Orthopaedics</h3><p class="mt-1.5 text-sm text-warm-600">Hand, wrist, soft-tissue releases, fracture care and integrated orthopaedic rehabilitation.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/orthopaedics.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Orthopaedics" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">9 services</span></div><h3 class="mt-3 text-lg font-bold">ENT</h3><p class="mt-1.5 text-sm text-warm-600">Ear, nose and throat day-care procedures in a dedicated sterile theatre.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/ent.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=ENT" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">6 services</span></div><h3 class="mt-3 text-lg font-bold">Ophthalmology</h3><p class="mt-1.5 text-sm text-warm-600">Day-care eye procedures including eyelid surgeries, pterygium and cataract care.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/ophthalmology.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Ophthalmology" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Major Day-Care</span><span class="text-xs text-warm-600">10 services</span></div><h3 class="mt-3 text-lg font-bold">Gynaecology</h3><p class="mt-1.5 text-sm text-warm-600">Diagnostic and minor gynaecological day-care procedures under strict clinical protocols.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/gynaecology.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Gynaecology" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">7 services</span></div><h3 class="mt-3 text-lg font-bold">Urology</h3><p class="mt-1.5 text-sm text-warm-600">Endoscopic and day-care urological procedures with anaesthesia support.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/urology.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Urology" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Minor Room</span><span class="text-xs text-warm-600">10 services</span></div><h3 class="mt-3 text-lg font-bold">Skin & Subcutaneous</h3><p class="mt-1.5 text-sm text-warm-600">Clean minor-room procedures for cysts, lipomas, skin lesions and wound care.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/skin-and-subcutaneous.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Skin%20%26%20Subcutaneous" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">6 services</span></div><h3 class="mt-3 text-lg font-bold">Plastic & Reconstructive</h3><p class="mt-1.5 text-sm text-warm-600">Scar revision, minor grafting, contracture release and precision tissue repair.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/plastic-reconstructive.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Plastic%20%26%20Reconstructive" class="text-xs font-bold text-brand-deep">Book →</a></div></div><div class="flex flex-col justify-between rounded-2xl border border-warm-200 bg-white p-6 shadow-soft hover:border-brand/35"><div><div class="flex items-center justify-between"><span class="rounded-full bg-brand-light px-2.5 py-1 text-[11px] font-bold text-brand-deep">Day-Care OT</span><span class="text-xs text-warm-600">6 services</span></div><h3 class="mt-3 text-lg font-bold">Paediatric Surgery</h3><p class="mt-1.5 text-sm text-warm-600">Selected day-care surgical care for children with paediatric anaesthesia and monitoring.</p></div><div class="mt-5 flex justify-between border-t border-warm-200 pt-4"><a href="specialties/paediatric-surgery.html" class="text-xs font-semibold text-brand hover:underline">See all services</a><a href="book.html?specialty=Paediatric%20Surgery" class="text-xs font-bold text-brand-deep">Book →</a></div></div>
+    </div>
+    <div class="mt-8 grid gap-5 md:grid-cols-2">
+      <div class="flex flex-col justify-between gap-4 rounded-2xl border border-brand/20 bg-brand-light/40 p-6 sm:flex-row sm:items-center"><div><span class="text-[11px] font-bold uppercase tracking-wider text-brand">Hospital Support Department</span><h3 class="text-lg font-bold">Critical Care & Ventilator ICU</h3><p class="text-sm text-warm-600">24/7 monitored intensive care with mechanical ventilation, sepsis support and post-operative backup.</p></div><a href="facilities.html" class="shrink-0 rounded-xl bg-white px-4 py-2.5 text-xs font-bold text-brand-deep shadow-sm hover:bg-brand hover:text-white">Explore →</a></div><div class="flex flex-col justify-between gap-4 rounded-2xl border border-brand/20 bg-brand-light/40 p-6 sm:flex-row sm:items-center"><div><span class="text-[11px] font-bold uppercase tracking-wider text-brand">Hospital Support Department</span><h3 class="text-lg font-bold">Physiotherapy & Rehabilitation</h3><p class="text-sm text-warm-600">Integrated pre-operative and post-operative neuro, ortho, cardiac, paediatric and geriatric recovery.</p></div><a href="rehabilitation.html" class="shrink-0 rounded-xl bg-white px-4 py-2.5 text-xs font-bold text-brand-deep shadow-sm hover:bg-brand hover:text-white">Explore →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARE JOURNEY -->
+<section class="border-b border-warm-200 bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6">
+    <div class="text-center"><p class="text-xs font-bold uppercase tracking-widest text-brand">Continuity of Care</p><h2 class="mt-2 text-2xl font-bold text-warm-800 sm:text-3xl">Before, during and after surgery — one connected journey</h2></div>
+    <div class="mt-10 space-y-4">
+      <div class="flex items-start gap-5 rounded-2xl border border-warm-200 bg-warm-50/70 p-6"><div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border-2 border-brand bg-white text-sm font-bold text-brand-deep">01</div><div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Pre-Op</span><h3 class="mt-1.5 text-lg font-bold">Consultation & Assessment</h3><p class="mt-1 text-sm text-warm-600">Meet your specialist or visiting surgeon in Kachiguda. Pre-anaesthetic check and clear procedure guidance before admission.</p></div></div><div class="flex items-start gap-5 rounded-2xl border border-warm-200 bg-warm-50/70 p-6"><div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border-2 border-brand bg-white text-sm font-bold text-brand-deep">02</div><div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Surgery</span><h3 class="mt-1.5 text-lg font-bold">Sterile Operating Theatre</h3><p class="mt-1 text-sm text-warm-600">Dedicated minor room and day-care OTs with continuous anaesthesia monitoring, sterile workflows and emergency ICU backup.</p></div></div><div class="flex items-start gap-5 rounded-2xl border border-warm-200 bg-warm-50/70 p-6"><div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border-2 border-brand bg-white text-sm font-bold text-brand-deep">03</div><div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Recovery</span><h3 class="mt-1.5 text-lg font-bold">Monitored Recovery & ICU</h3><p class="mt-1 text-sm text-warm-600">Quiet post-operative recovery bays supported by 24/7 nursing and ventilator-equipped ICU when clinically indicated.</p></div></div><div class="flex items-start gap-5 rounded-2xl border border-warm-200 bg-warm-50/70 p-6"><div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border-2 border-brand bg-white text-sm font-bold text-brand-deep">04</div><div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Rehab</span><h3 class="mt-1.5 text-lg font-bold">Structured Rehabilitation</h3><p class="mt-1 text-sm text-warm-600">Our physiotherapy and rehabilitation team steps in early with gait training, joint mobilisation and pain management.</p></div></div><div class="flex items-start gap-5 rounded-2xl border border-warm-200 bg-warm-50/70 p-6"><div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border-2 border-brand bg-white text-sm font-bold text-brand-deep">05</div><div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Home</span><h3 class="mt-1.5 text-lg font-bold">Confident Return Home</h3><p class="mt-1 text-sm text-warm-600">Clear discharge instructions, scheduled follow-up reminders and 24/7 helpline access from Kachiguda to your home.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS LIVE PREVIEW -->
+<section class="border-b border-warm-200 bg-warm-50 py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 flex items-end justify-between"><div><p class="text-xs font-bold uppercase tracking-widest text-brand">Medical &amp; Rehabilitation Team</p><h2 class="mt-2 text-2xl font-bold sm:text-3xl">Qualified clinicians with transparent credentials</h2></div><a href="doctors.html" class="text-sm font-semibold text-brand hover:underline">Full directory →</a></div>
+    <div id="homeDoctors" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+  </div>
+</section>
+
+<!-- OPERATE AT SADHU -->
+<section class="bg-brand-deep py-16 text-white sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="grid items-start gap-10 lg:grid-cols-12">
+      <div class="space-y-5 lg:col-span-5">
+        <span class="inline-block rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase text-emerald-100">For Visiting Surgeons</span>
+        <h2 class="text-2xl font-bold sm:text-3xl">Operate at Sadhu — upcoming open OT windows</h2>
+        <p class="text-sm leading-relaxed text-emerald-100/90">Independent surgeons can verify credentials once, hold an OT window online, and operate with anaesthesia, nursing support and ventilator ICU backup.</p>
+        <a href="operate.html" class="inline-block rounded-xl bg-white px-5 py-3 text-sm font-bold text-brand-deep hover:bg-brand-light">Register or Book OT →</a>
+      </div>
+      <div class="grid gap-3.5 sm:grid-cols-2 lg:col-span-7">
+        <div class="rounded-2xl border border-white/15 bg-white/10 p-5"><div class="flex justify-between"><span class="text-xs font-bold uppercase text-emerald-200">Day-Care OT 1</span><span class="rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[11px] font-bold">Open</span></div><div class="mt-2 text-base font-bold text-white">Tomorrow · 09:00 AM – 11:30 AM</div><div class="mt-1 text-xs text-emerald-100/80">2.5 hrs window (incl. 30m sterilisation buffer)</div><div class="mt-3 border-t border-white/10 pt-2.5 text-xs">Level: <strong>Day-care OT</strong></div></div><div class="rounded-2xl border border-white/15 bg-white/10 p-5"><div class="flex justify-between"><span class="text-xs font-bold uppercase text-emerald-200">Minor Procedure Room</span><span class="rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[11px] font-bold">Open</span></div><div class="mt-2 text-base font-bold text-white">Tomorrow · 12:00 PM – 02:00 PM</div><div class="mt-1 text-xs text-emerald-100/80">2 hrs window</div><div class="mt-3 border-t border-white/10 pt-2.5 text-xs">Level: <strong>Minor room</strong></div></div><div class="rounded-2xl border border-white/15 bg-white/10 p-5"><div class="flex justify-between"><span class="text-xs font-bold uppercase text-emerald-200">Day-Care OT 2</span><span class="rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[11px] font-bold">Open</span></div><div class="mt-2 text-base font-bold text-white">Day After · 08:30 AM – 12:30 PM</div><div class="mt-1 text-xs text-emerald-100/80">4 hrs window</div><div class="mt-3 border-t border-white/10 pt-2.5 text-xs">Level: <strong>Major day-care</strong></div></div><div class="rounded-2xl border border-white/15 bg-white/10 p-5"><div class="flex justify-between"><span class="text-xs font-bold uppercase text-emerald-200">Day-Care OT 1</span><span class="rounded-full bg-emerald-400/25 px-2.5 py-0.5 text-[11px] font-bold">Held</span></div><div class="mt-2 text-base font-bold text-white">Day After · 02:30 PM – 05:30 PM</div><div class="mt-1 text-xs text-emerald-100/80">3 hrs window</div><div class="mt-3 border-t border-white/10 pt-2.5 text-xs">Level: <strong>Day-care OT</strong></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DAY-CARE TIMELINE -->
+<section class="border-b border-warm-200 bg-white py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <p class="text-xs font-bold uppercase tracking-widest text-brand">Interactive Walkthrough</p>
+    <h2 class="mt-2 text-2xl font-bold sm:text-3xl">Your day-care surgery visit, hour by hour</h2>
+    <div class="mt-8 grid gap-8 lg:grid-cols-12">
+      <div id="daycareBtns" class="flex flex-col gap-2.5 lg:col-span-6"></div>
+      <div id="daycareDetail" class="rounded-3xl border border-warm-200 bg-warm-50 p-8 lg:col-span-6"></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOGS LIVE PREVIEW -->
+<section class="border-b border-warm-200 bg-warm-50 py-16 sm:py-20">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 flex items-end justify-between"><div><p class="text-xs font-bold uppercase tracking-widest text-brand">Medical &amp; Patient Guides</p><h2 class="mt-2 text-2xl font-bold sm:text-3xl">Latest articles reviewed by clinicians</h2></div><a href="blog.html" class="text-sm font-semibold text-brand hover:underline">Read all →</a></div>
+    <div id="homeBlogs" class="grid gap-6 md:grid-cols-3"></div>
+  </div>
+</section>
+
+<!-- CONTACT STRIP -->
+<section class="bg-white py-14">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="grid items-center gap-8 rounded-3xl border border-warm-200 bg-warm-50 p-6 sm:p-10 lg:grid-cols-12">
+      <div class="space-y-4 lg:col-span-7">
+        <h2 class="text-2xl font-bold">Reach Sadhu Hospital, Kachiguda</h2>
+        <div class="grid gap-3 text-sm sm:grid-cols-2">
+          <a href="tel:+914029345566" class="rounded-xl bg-white p-3.5 shadow-sm"><div class="text-[11px] text-warm-600">Hospital Landline</div><div data-contact="landline" class="font-bold">+91 40 2934 5566</div></a>
+          <a href="tel:+919963225333" class="rounded-xl bg-white p-3.5 shadow-sm"><div class="text-[11px] text-warm-600">24/7 Helpline &amp; Mobile</div><div data-contact="mobile" class="font-bold">+91 99632 25333</div></a>
+        </div>
+        <p class="text-sm text-warm-600">Kachiguda Station Rd, beside D-Mart, opp. Kumar Theatre, Railway Quarters, Kachiguda, Hyderabad, Telangana 500027</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://wa.me/919963225333" target="_blank" class="rounded-xl bg-[#15803d] px-4 py-2.5 text-xs font-bold text-white">WhatsApp Desk</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Sadhu+Hospital+beside+D-Mart+opposite+Kumar+Theatre+Kachiguda+Hyderabad+500027" target="_blank" class="rounded-xl border border-warm-200 bg-white px-4 py-2.5 text-xs font-bold">Exact Building Directions</a>
+          <a href="book.html" class="rounded-xl bg-brand px-4 py-2.5 text-xs font-bold text-white">Book Appointment</a>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-2xl border border-warm-200 bg-white lg:col-span-5">
+        <iframe title="Sadhu Hospital Map" src="https://www.google.com/maps?q=Sadhu+Hospital+beside+D-Mart+opposite+Kumar+Theatre+Kachiguda+Hyderabad+500027&output=embed" class="h-64 w-full border-0" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+</section></main>
+
+  <footer class="border-t border-warm-200 bg-brand-dark pb-20 text-white md:pb-0">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:44px;height:44px"><img src="./images/sadhu-emblem.png" alt="Sadhu Hospital" class="h-full w-full object-contain p-0.5" /></div>
+            <div><div class="text-lg font-bold text-white">Sadhu Hospital</div><div class="text-xs text-emerald-200/80">Surgery · Critical Care · Rehab</div></div>
+          </div>
+          <p class="text-sm leading-relaxed text-emerald-100/80">Dedicated day-care surgical theatres, 24/7 ventilator ICU and integrated rehabilitation in Kachiguda, Hyderabad.</p>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Hospital &amp; Care</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./specialties.html" class="hover:text-white">Surgical Specialties</a></li>
+            <li><a href="./doctors.html" class="hover:text-white">Doctors &amp; Credentials</a></li>
+            <li><a href="./facilities.html" class="hover:text-white">OT, ICU &amp; Virtual View</a></li>
+            <li><a href="./rehabilitation.html" class="hover:text-white">Rehabilitation Department</a></li>
+            <li><a href="./patient-guide.html" class="hover:text-white">Patient Guide &amp; FAQ</a></li>
+            <li><a href="./gallery.html" class="hover:text-white">Hospital Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Portals &amp; Governance</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./operate.html" class="hover:text-white">Operate at Sadhu (Surgeons)</a></li>
+            <li><a href="./book.html" class="hover:text-white">Book an Appointment</a></li>
+            <li><a href="./emergency.html" class="text-red-300 hover:text-red-200">24/7 Emergency &amp; Ambulance</a></li>
+            <li><a href="./admin.html" class="font-bold text-amber-300 hover:text-amber-200">Hospital Admin Panel (PIN: 1234)</a></li>
+            <li><a href="./content-panel.html" class="font-bold text-emerald-200 hover:text-white">Developer Blog Panel (PIN: 5678)</a></li>
+            <li><a href="./legal.html" class="hover:text-white">Privacy, Consent &amp; Patient Rights</a></li>
+          </ul>
+        </div>
+        <div class="space-y-2.5 text-sm text-emerald-100/85">
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Visit &amp; 24/7 Helpline</h3>
+          <div><a data-contact="landline" href="tel:+914029345566" class="font-bold text-white">+91 40 2934 5566</a></div>
+          <div><a data-contact="mobile" href="tel:+919963225333" class="font-bold text-white">+91 99632 25333</a></div>
+          <div><a data-contact="email" href="mailto:sadhuhospitals@gmail.com">sadhuhospitals@gmail.com</a></div>
+          <p class="text-xs leading-relaxed">Kachiguda Station Rd, beside D-Mart, opp. Kumar Theatre, Railway Quarters, Kachiguda, Hyderabad, Telangana 500027</p>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-xs text-emerald-200/75 sm:flex-row">
+        <p>© 2026 Sadhu Hospital, Kachiguda, Hyderabad. All rights reserved.</p>
+        <p>Factual medical information only. No promotional claims or paid referrals.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919963225333" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-[#25D366] px-4 py-3 text-sm font-bold text-white shadow-lg md:inline-flex">WhatsApp</a>
+  <div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-warm-200 bg-white/95 p-2 shadow-lg md:hidden">
+    <a href="tel:+919963225333" class="rounded-xl py-2.5 text-center text-xs font-bold text-brand-deep">Call</a>
+    <a href="https://wa.me/919963225333" target="_blank" class="rounded-xl py-2.5 text-center text-xs font-bold text-[#15803d]">WhatsApp</a>
+    <a href="./book.html" class="rounded-xl bg-brand py-2.5 text-center text-xs font-bold text-white">Book</a>
+  </div>
+
+  <script src="./assets/app.js"></script>
+  <script>
+(function(){
+  var st=window.getSadhuState(), zones=st.zones;
+  var svg=document.getElementById("bodySvg"), lSkin=document.getElementById("layerSkin"), lMuscle=document.getElementById("layerMuscle"), lSkel=document.getElementById("layerSkeleton");
+  var hLayer=document.getElementById("hotspotLayer"), panel=document.getElementById("finderPanel"), statusEl=document.getElementById("finderStatus"), resetBtn=document.getElementById("resetBodyBtn");
+  var layerBtns=document.querySelectorAll(".layer-btn"), activeZone=null, activeSub=null, layer="skin";
+
+  function applyLayer(){
+    lSkin.style.opacity = layer==="skin" ? "1" : layer==="muscle" ? "0.35" : "0.14";
+    lMuscle.style.opacity = layer==="muscle" ? "0.72" : layer==="skeleton" ? "0.12" : "0";
+    lSkel.style.opacity = layer==="skeleton" ? "1" : layer==="muscle" ? "0.55" : "0";
+    layerBtns.forEach(function(b){ b.className = b.dataset.layer===layer ? "layer-btn rounded-md bg-brand px-2 py-0.5 text-white" : "layer-btn rounded-md px-2 py-0.5 text-warm-600"; });
+  }
+  function renderHotspots(){
+    var ns="http://www.w3.org/2000/svg"; hLayer.innerHTML="";
+    if(!activeZone){
+      zones.forEach(function(z){
+        var g=document.createElementNS(ns,"g"); g.style.cursor="pointer"; g.addEventListener("click",function(){ selectZone(z); });
+        var pulse=document.createElementNS(ns,"circle"); pulse.setAttribute("cx",z.cx); pulse.setAttribute("cy",z.cy); pulse.setAttribute("r",z.r); pulse.setAttribute("fill","rgba(0,126,51,0.16)"); pulse.setAttribute("class","pulse-dot");
+        var c=document.createElementNS(ns,"circle"); c.setAttribute("cx",z.cx); c.setAttribute("cy",z.cy); c.setAttribute("r","8"); c.setAttribute("fill","#fff"); c.setAttribute("stroke","#007E33"); c.setAttribute("stroke-width","2.4");
+        var dot=document.createElementNS(ns,"circle"); dot.setAttribute("cx",z.cx); dot.setAttribute("cy",z.cy); dot.setAttribute("r","3.2"); dot.setAttribute("fill","#007E33");
+        g.appendChild(pulse); g.appendChild(c); g.appendChild(dot); hLayer.appendChild(g);
+      });
+    } else {
+      activeZone.subPoints.forEach(function(sp){
+        var isA=activeSub && activeSub.id===sp.id;
+        var g=document.createElementNS(ns,"g"); g.style.cursor="pointer"; g.addEventListener("click",function(){ activeSub=sp; renderHotspots(); renderPanel(); });
+        var c=document.createElementNS(ns,"circle"); c.setAttribute("cx",sp.cx); c.setAttribute("cy",sp.cy); c.setAttribute("r",isA?"4.2":"3.2"); c.setAttribute("fill",isA?"#F88302":"#fff"); c.setAttribute("stroke",isA?"#fff":"#007E33"); c.setAttribute("stroke-width","1.4");
+        var tx=document.createElementNS(ns,"text"); tx.setAttribute("x",sp.cx+(sp.dx||6)); tx.setAttribute("y",sp.cy+1.8); tx.setAttribute("text-anchor",sp.anchor||"start"); tx.setAttribute("font-size","4.6"); tx.setAttribute("font-weight","700"); tx.setAttribute("fill",isA?"#B45309":"#064E26"); tx.style.paintOrder="stroke"; tx.style.stroke="#fff"; tx.style.strokeWidth="2px"; tx.textContent=sp.label;
+        g.appendChild(c); g.appendChild(tx); hLayer.appendChild(g);
+      });
+    }
+  }
+  function renderPanel(){
+    if(!activeZone){
+      statusEl.textContent="Full Body View · Tap to Zoom";
+      resetBtn.className="inline-flex items-center gap-1.5 rounded-xl border border-warm-200 bg-warm-50 px-4 py-2 text-xs font-bold text-warm-600";
+      panel.innerHTML='<div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-card sm:p-8"><span class="text-xs font-bold uppercase tracking-wider text-brand">How it works</span><h3 class="mt-1 text-2xl font-bold text-warm-800">Tap a body area to zoom in &amp; inspect the skeleton</h3><p class="mt-2 text-sm text-warm-600">Start with the full body view, then tap any region to zoom in, peel back the skin layer to reveal the skeleton underneath, and tap individual points like Eyes, Ear, Nose, Throat, Shoulder, Elbow or Wrist.</p><div class="mt-6 grid gap-3 sm:grid-cols-2">'+zones.map(function(z){return '<button data-z="'+z.id+'" class="zone-card flex items-center justify-between rounded-2xl border border-warm-200 bg-warm-50 px-4 py-3 text-left hover:border-brand/40"><div><div class="text-sm font-bold">'+z.pillLabel+'</div><div class="text-[11px] text-warm-600">'+z.subPoints.map(function(p){return p.label;}).join(" · ")+'</div></div><span class="text-brand">→</span></button>';}).join("")+'</div></div>';
+      panel.querySelectorAll(".zone-card").forEach(function(b){ b.addEventListener("click",function(){ var f=zones.find(function(x){return x.id===b.dataset.z;}); if(f) selectZone(f); }); });
+      return;
+    }
+    statusEl.textContent="Zoomed: "+activeZone.pillLabel;
+    resetBtn.className="inline-flex items-center gap-1.5 rounded-xl border border-brand bg-brand px-4 py-2 text-xs font-bold text-white shadow-sm";
+    var sp=activeSub;
+    panel.innerHTML='<div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-card sm:p-8"><div class="flex flex-wrap items-center justify-between gap-2 border-b border-warm-200 pb-4"><div><span class="text-xs font-bold uppercase text-brand">'+activeZone.sublabel+'</span><h3 class="mt-1 text-xl font-bold sm:text-2xl">'+activeZone.pillLabel+' → '+sp.label+'</h3></div><a href="book.html?specialty='+encodeURIComponent(sp.specialty)+'" class="rounded-xl bg-brand px-4 py-2.5 text-sm font-semibold text-white">Book Consultation →</a></div><div class="mt-5 flex flex-wrap gap-2">'+activeZone.subPoints.map(function(p){return '<button data-sp="'+p.id+'" class="sub-btn rounded-xl px-3.5 py-2 text-xs font-bold '+(p.id===sp.id?'bg-saffron text-brand-dark':'border border-warm-200 bg-warm-50 text-warm-800')+'">'+p.label+'</button>';}).join("")+'</div><div class="mt-6 grid gap-6 sm:grid-cols-2"><div><p class="mb-2 text-xs font-bold uppercase text-warm-600">Recommended Department</p><span class="inline-block rounded-xl border border-brand/20 bg-brand-light px-3.5 py-2 text-xs font-bold text-brand-deep">'+sp.specialty+'</span><p class="mt-3 text-sm text-warm-600">'+sp.description+'</p></div><div><p class="mb-2 text-xs font-bold uppercase text-warm-600">Available Procedures</p><ul class="space-y-2 text-sm">'+sp.procedures.map(function(pr){return '<li>• '+pr+'</li>';}).join("")+'</ul></div></div><div class="mt-6 flex items-center justify-between rounded-2xl bg-warm-50 p-3.5 text-xs text-warm-600"><span>'+activeZone.note+'</span><button id="backFull" class="font-bold text-brand hover:underline">← Full body</button></div></div>';
+    panel.querySelectorAll(".sub-btn").forEach(function(b){ b.addEventListener("click",function(){ activeSub=activeZone.subPoints.find(function(x){return x.id===b.dataset.sp;}); renderHotspots(); renderPanel(); }); });
+    var bf=document.getElementById("backFull"); if(bf) bf.addEventListener("click",resetView);
+  }
+  function selectZone(z){ activeZone=z; activeSub=z.subPoints[0]; layer="skeleton"; svg.setAttribute("viewBox",z.zoomViewBox); applyLayer(); renderHotspots(); renderPanel(); }
+  function resetView(){ activeZone=null; activeSub=null; layer="skin"; svg.setAttribute("viewBox","0 0 240 320"); applyLayer(); renderHotspots(); renderPanel(); }
+  layerBtns.forEach(function(b){ b.addEventListener("click",function(){ layer=b.dataset.layer; applyLayer(); }); });
+  resetBtn.addEventListener("click",resetView);
+  applyLayer(); renderHotspots(); renderPanel();
+
+  // Render live Doctors & Published Blogs from localStorage
+  document.getElementById("homeDoctors").innerHTML = st.doctors.filter(function(d){return d.active;}).slice(0,4).map(function(d){
+    return '<div class="overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-soft"><img src="'+d.image+'" alt="'+d.name+'" class="h-60 w-full object-cover object-top"/><div class="space-y-1.5 p-5"><span class="inline-block rounded-md bg-brand-light px-2 py-0.5 text-[11px] font-semibold text-brand-deep">'+d.specialty+'</span><h3 class="text-base font-bold">'+d.name+'</h3><p class="text-xs font-medium text-warm-600">'+d.qualification+'</p><a href="book.html?doctor='+encodeURIComponent(d.name)+'" class="mt-3 block rounded-xl border border-brand/30 bg-brand-light/60 py-2 text-center text-xs font-bold text-brand-deep hover:bg-brand hover:text-white">Book Consultation</a></div></div>';
+  }).join("");
+
+  document.getElementById("homeBlogs").innerHTML = st.blogs.filter(function(b){return b.status==="Published";}).slice(0,3).map(function(b){
+    return '<div class="overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-soft"><img src="'+b.coverImage+'" alt="'+b.title+'" class="h-48 w-full object-cover"/><div class="space-y-2 p-6"><div class="flex justify-between text-xs"><span class="font-semibold text-brand">'+b.category+'</span><span class="text-warm-600">'+b.readTime+'</span></div><h3 class="text-base font-bold">'+b.title+'</h3><p class="text-sm text-warm-600">'+b.excerpt+'</p><div class="border-t border-warm-200 pt-2 text-xs text-warm-600">Reviewed: <strong>'+b.reviewer+'</strong></div></div></div>';
+  }).join("");
+
+  // Day-care timeline
+  var dcBtns=document.getElementById("daycareBtns"), dcDetail=document.getElementById("daycareDetail"), dcIdx=0;
+  function renderDC(){
+    dcBtns.innerHTML=st.daycareTimeline.map(function(it,i){return '<button data-i="'+i+'" class="dc-btn flex items-center gap-3 rounded-2xl border p-4 text-left '+(i===dcIdx?'border-brand bg-brand-light':'border-warm-200 bg-warm-50')+'"><span class="rounded-xl px-3 py-1.5 text-xs font-bold '+(i===dcIdx?'bg-brand text-white':'bg-white text-warm-600 border border-warm-200')+'">'+it.time+'</span><span class="font-semibold">'+it.title+'</span></button>';}).join("");
+    var cur=st.daycareTimeline[dcIdx];
+    dcDetail.innerHTML='<span class="rounded-full bg-white px-3 py-1 text-xs font-bold text-brand-deep">Step '+(dcIdx+1)+' of '+st.daycareTimeline.length+' · '+cur.time+'</span><h3 class="mt-4 text-2xl font-bold">'+cur.title+'</h3><p class="mt-3 text-base text-warm-600">'+cur.desc+'</p>';
+    dcBtns.querySelectorAll(".dc-btn").forEach(function(b){ b.addEventListener("click",function(){ dcIdx=Number(b.dataset.i); renderDC(); }); });
+  }
+  renderDC();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operate at Sadhu | Sadhu Hospital</title>
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body data-prefix="./" class="min-h-screen bg-white text-warm-800 antialiased">
+  <header class="sticky top-0 z-40 border-b border-warm-200/80 bg-white/95 shadow-sm backdrop-blur-md">
+    <div class="bg-brand-dark text-xs text-emerald-100">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-white"><span class="h-1.5 w-1.5 rounded-full bg-saffron"></span>Kachiguda, Hyderabad · Surgery, ICU &amp; Rehabilitation</span>
+          <a data-contact="landline" href="tel:+914029345566" class="hidden hover:text-amber-300 sm:inline">+91 40 2934 5566</a>
+          <a data-contact="mobile" href="tel:+919963225333" class="hidden hover:text-amber-300 md:inline">+91 99632 25333</a>
+        </div>
+        <div class="flex rounded-md border border-white/15 bg-white/10 p-0.5 text-[11px]">
+          <button type="button" data-lang-btn="en" class="rounded bg-saffron px-2 py-0.5 font-bold text-brand-dark">EN</button>
+          <button type="button" data-lang-btn="hi" class="px-2 py-0.5 text-emerald-100 hover:text-white">हिन्दी</button>
+          <button type="button" data-lang-btn="te" class="px-2 py-0.5 text-emerald-100 hover:text-white">తెలుగు</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-3.5 sm:px-6">
+      <a href="./index.html" class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+        <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:48px;height:48px">
+          <img src="./images/sadhu-emblem.png" alt="Sadhu Hospital Emblem" class="h-full w-full object-contain p-0.5" />
+        </div>
+        <div>
+          <div class="text-lg font-extrabold leading-tight tracking-tight text-brand-dark sm:text-xl">Sadhu <span class="text-brand">Hospital</span></div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.14em] text-saffron-deep">Surgery · ICU · Rehab</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 xl:flex" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="home" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Home</a><a href="./about.html" data-i18n="about" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">About</a><a href="./specialties.html" data-i18n="specialties" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Facilities</a><a href="./blog.html" data-i18n="blog" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Blog</a><a href="./contact.html" data-i18n="contact" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Contact</a>
+        <a href="./operate.html" data-i18n="operate" class="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-saffron/40 bg-saffron-soft px-3.5 py-2 text-xs font-bold text-saffron-deep transition hover:bg-saffron hover:text-white">Operate at Sadhu</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <button id="globalSearchBtn" type="button" aria-label="Search" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 hover:bg-brand-light/70">🔍</button>
+        <a href="./emergency.html" data-i18n="emergency" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-emergency px-3.5 py-2.5 text-xs font-bold uppercase tracking-wide text-white shadow-sm hover:bg-emergency-deep sm:inline-flex">Emergency</a>
+        <a href="./book.html" data-i18n="book" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-brand px-4 py-2.5 text-xs font-bold text-white shadow-soft hover:bg-brand-deep md:inline-flex">Book Visit</a>
+        <button id="menuBtn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 xl:hidden" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-warm-200 bg-white xl:hidden">
+      <div class="grid gap-1 px-4 py-4">
+        <a href="./operate.html" class="mb-2 rounded-xl bg-saffron px-4 py-3 text-center text-sm font-bold text-white">Operate at Sadhu (Open OT Slots)</a>
+        <a href="./index.html" data-i18n="home" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Home</a><a href="./about.html" data-i18n="about" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">About</a><a href="./specialties.html" data-i18n="specialties" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Facilities</a><a href="./blog.html" data-i18n="blog" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Blog</a><a href="./contact.html" data-i18n="contact" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Contact</a>
+        <div class="mt-3 grid grid-cols-2 gap-2 border-t border-warm-200 pt-3">
+          <a href="./emergency.html" class="rounded-xl bg-emergency px-3 py-2.5 text-center text-sm font-bold text-white">Emergency</a>
+          <a href="./book.html" class="rounded-xl bg-brand px-3 py-2.5 text-center text-sm font-bold text-white">Book Visit</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchModal" class="modal-backdrop">
+    <div class="w-full max-w-xl overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-warm-200 px-4 py-3">
+        <span>🔍</span>
+        <input id="searchInput" type="text" placeholder="Search departments, treatments or doctors..." class="w-full text-sm outline-none" />
+        <button id="searchClose" type="button" class="rounded-lg px-2 py-1 text-xs font-bold hover:bg-warm-100">✕</button>
+      </div>
+      <div id="searchResults" class="max-h-80 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <main>
+<section class="bg-warm-50 py-14"><div class="mx-auto max-w-7xl px-4 sm:px-6">
+  <div class="rounded-3xl bg-brand-deep p-8 text-white sm:p-10"><span class="rounded-full bg-white/15 px-3 py-1 text-xs font-bold uppercase">Visiting Surgeon Programme</span><h1 class="mt-3 text-3xl font-bold sm:text-4xl">Operate at Sadhu Hospital</h1><p class="mt-2 max-w-2xl text-sm text-emerald-100">Book minor rooms or day-care OTs with anaesthetist coverage, 30-min sterilisation buffers and 24/7 ICU backup. Zero referral commissions.</p></div>
+  <div class="mt-8 grid gap-4 md:grid-cols-3">
+    <div class="rounded-2xl border border-warm-200 bg-white p-5"><h2 class="font-bold text-brand-deep">Minor room</h2><p class="mt-1 text-xs text-warm-600">Suturing, warts, ear wax, nail avulsion. Local anaesthetic + nursing support.</p></div>
+    <div class="rounded-2xl border border-warm-200 bg-white p-5"><h2 class="font-bold text-brand-deep">Day-care OT</h2><p class="mt-1 text-xs text-warm-600">Lipoma, carpal tunnel, haemorrhoids, cataract. Full OT + monitoring.</p></div>
+    <div class="rounded-2xl border border-warm-200 bg-white p-5"><h2 class="font-bold text-brand-deep">Major day-care</h2><p class="mt-1 text-xs text-warm-600">Laparoscopy, tonsillectomy, appendicectomy. GA + recovery + ICU backup.</p></div>
+  </div>
+  <div class="mt-8 flex flex-wrap gap-2">
+    <button id="otTabBook" class="rounded-xl bg-brand px-5 py-2.5 text-sm font-bold text-white">Book an OT Slot</button>
+    <button id="otTabReg" class="rounded-xl border border-warm-200 bg-white px-5 py-2.5 text-sm font-bold">Surgeon Registration</button>
+    <button id="otTabRules" class="rounded-xl border border-warm-200 bg-white px-5 py-2.5 text-sm font-bold">OT Governance &amp; Rules</button>
+  </div>
+  <div id="otBookPane" class="mt-6 grid gap-8 lg:grid-cols-12">
+    <form id="otForm" class="space-y-4 rounded-3xl border border-warm-200 bg-white p-6 shadow-card lg:col-span-7">
+      <h2 class="text-xl font-bold">Hold an OT Time Window (30-min buffer enforced)</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div><label class="mb-1 block text-xs font-bold">Surgeon Profile</label><select id="otSurg" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"></select></div>
+        <div><label class="mb-1 block text-xs font-bold">Procedure</label><select id="otProc" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"></select></div>
+        <div><label class="mb-1 block text-xs font-bold">Theatre / Room</label><select id="otRoom" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"><option>Minor Procedure Room</option><option>Day-Care OT 1</option><option>Day-Care OT 2</option></select></div>
+        <div><label class="mb-1 block text-xs font-bold">Level</label><select id="otLevel" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"><option>Minor room</option><option>Day-care OT</option><option>Major day-care</option></select></div>
+        <div><label class="mb-1 block text-xs font-bold">Date</label><input id="otDate" type="date" value="2026-12-23" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/></div>
+        <div><label class="mb-1 block text-xs font-bold">Start Time &amp; Duration (mins)</label><div class="flex gap-2"><input id="otTime" type="time" value="11:30" class="flex-1 rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/><input id="otDur" type="number" value="45" min="15" step="15" class="w-24 rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/></div></div>
+      </div>
+      <div id="otFeedback" class="hidden rounded-xl p-3 text-xs font-bold"></div>
+      <button type="submit" class="w-full rounded-xl bg-brand py-3 text-sm font-bold text-white">Hold OT Slot</button>
+    </form>
+    <div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft lg:col-span-5"><h3 class="text-base font-bold">Live OT Booking Queue</h3><div id="otQueue" class="mt-4 space-y-2.5"></div></div>
+  </div>
+  <form id="otRegPane" class="mt-6 hidden max-w-2xl space-y-4 rounded-3xl border border-warm-200 bg-white p-6 shadow-card">
+    <h2 class="text-xl font-bold">Surgeon Credential Registration</h2>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <input id="rgName" required placeholder="Surgeon Full Name (Dr. ...)" class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/>
+      <input id="rgQual" required placeholder="Qualification (MS / DNB / MCh)" class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/>
+      <input id="rgReg" required placeholder="Medical Council Reg. No." class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/>
+      <input id="rgSpec" required placeholder="Primary Surgical Specialty" class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/>
+      <input id="rgInd" type="date" value="2027-12-31" class="sm:col-span-2 rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/>
+    </div>
+    <div id="rgMsg" class="hidden rounded-xl bg-brand-light p-3 text-xs font-bold text-brand-deep"></div>
+    <button type="submit" class="rounded-xl bg-brand px-6 py-3 text-sm font-bold text-white">Submit for Verification</button>
+  </form>
+  <div id="otRulesPane" class="mt-6 hidden grid gap-5 rounded-3xl border border-warm-200 bg-white p-6 shadow-soft md:grid-cols-2">
+    <div class="rounded-2xl bg-warm-50 p-5"><h3 class="font-bold">No double booking &amp; 30-min buffer</h3><p class="mt-1 text-sm text-warm-600">Mandatory cleaning and sterilisation turnaround is enforced between cases.</p></div>
+    <div class="rounded-2xl bg-warm-50 p-5"><h3 class="font-bold">Zero referral commissions</h3><p class="mt-1 text-sm text-warm-600">Billing covers theatre facility, equipment, anaesthesia and nursing only.</p></div>
+  </div>
+</div></section></main>
+
+  <footer class="border-t border-warm-200 bg-brand-dark pb-20 text-white md:pb-0">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:44px;height:44px"><img src="./images/sadhu-emblem.png" alt="Sadhu Hospital" class="h-full w-full object-contain p-0.5" /></div>
+            <div><div class="text-lg font-bold text-white">Sadhu Hospital</div><div class="text-xs text-emerald-200/80">Surgery · Critical Care · Rehab</div></div>
+          </div>
+          <p class="text-sm leading-relaxed text-emerald-100/80">Dedicated day-care surgical theatres, 24/7 ventilator ICU and integrated rehabilitation in Kachiguda, Hyderabad.</p>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Hospital &amp; Care</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./specialties.html" class="hover:text-white">Surgical Specialties</a></li>
+            <li><a href="./doctors.html" class="hover:text-white">Doctors &amp; Credentials</a></li>
+            <li><a href="./facilities.html" class="hover:text-white">OT, ICU &amp; Virtual View</a></li>
+            <li><a href="./rehabilitation.html" class="hover:text-white">Rehabilitation Department</a></li>
+            <li><a href="./patient-guide.html" class="hover:text-white">Patient Guide &amp; FAQ</a></li>
+            <li><a href="./gallery.html" class="hover:text-white">Hospital Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Portals &amp; Governance</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./operate.html" class="hover:text-white">Operate at Sadhu (Surgeons)</a></li>
+            <li><a href="./book.html" class="hover:text-white">Book an Appointment</a></li>
+            <li><a href="./emergency.html" class="text-red-300 hover:text-red-200">24/7 Emergency &amp; Ambulance</a></li>
+            <li><a href="./admin.html" class="font-bold text-amber-300 hover:text-amber-200">Hospital Admin Panel (PIN: 1234)</a></li>
+            <li><a href="./content-panel.html" class="font-bold text-emerald-200 hover:text-white">Developer Blog Panel (PIN: 5678)</a></li>
+            <li><a href="./legal.html" class="hover:text-white">Privacy, Consent &amp; Patient Rights</a></li>
+          </ul>
+        </div>
+        <div class="space-y-2.5 text-sm text-emerald-100/85">
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Visit &amp; 24/7 Helpline</h3>
+          <div><a data-contact="landline" href="tel:+914029345566" class="font-bold text-white">+91 40 2934 5566</a></div>
+          <div><a data-contact="mobile" href="tel:+919963225333" class="font-bold text-white">+91 99632 25333</a></div>
+          <div><a data-contact="email" href="mailto:sadhuhospitals@gmail.com">sadhuhospitals@gmail.com</a></div>
+          <p class="text-xs leading-relaxed">Kachiguda Station Rd, beside D-Mart, opp. Kumar Theatre, Railway Quarters, Kachiguda, Hyderabad, Telangana 500027</p>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-xs text-emerald-200/75 sm:flex-row">
+        <p>© 2026 Sadhu Hospital, Kachiguda, Hyderabad. All rights reserved.</p>
+        <p>Factual medical information only. No promotional claims or paid referrals.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919963225333" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-[#25D366] px-4 py-3 text-sm font-bold text-white shadow-lg md:inline-flex">WhatsApp</a>
+  <div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-warm-200 bg-white/95 p-2 shadow-lg md:hidden">
+    <a href="tel:+919963225333" class="rounded-xl py-2.5 text-center text-xs font-bold text-brand-deep">Call</a>
+    <a href="https://wa.me/919963225333" target="_blank" class="rounded-xl py-2.5 text-center text-xs font-bold text-[#15803d]">WhatsApp</a>
+    <a href="./book.html" class="rounded-xl bg-brand py-2.5 text-center text-xs font-bold text-white">Book</a>
+  </div>
+
+  <script src="./assets/app.js"></script>
+  <script>
+(function(){
+  function mins(t){ var p=t.split(":"); return Number(p[0])*60+Number(p[1]); }
+  function refresh(){
+    var st=window.getSadhuState();
+    document.getElementById("otSurg").innerHTML=st.surgeons.map(function(s){return '<option value="'+s.id+'">'+s.name+' ('+(s.verified?'Verified':'Pending Verification')+')</option>';}).join("");
+    document.getElementById("otProc").innerHTML=st.procedures.map(function(p){return '<option>'+p.name+'</option>';}).join("");
+    document.getElementById("otQueue").innerHTML=st.otBookings.map(function(b){return '<div class="flex items-center justify-between rounded-xl bg-warm-50 p-3 text-xs"><div><div class="font-bold">'+b.room+' · '+b.date+' '+b.startTime+'</div><div class="text-warm-600">'+b.surgeonName+' · '+b.procedure+'</div></div><span class="rounded-full bg-brand-light px-2.5 py-1 font-bold text-brand-deep">'+b.state+'</span></div>';}).join("");
+  }
+  function setTab(k){
+    ["Book","Reg","Rules"].forEach(function(n){
+      document.getElementById("ot"+n+"Pane").classList.toggle("hidden", n!==k);
+      document.getElementById("otTab"+n).className = n===k ? "rounded-xl bg-brand px-5 py-2.5 text-sm font-bold text-white" : "rounded-xl border border-warm-200 bg-white px-5 py-2.5 text-sm font-bold";
+    });
+  }
+  document.getElementById("otTabBook").onclick=function(){setTab("Book");};
+  document.getElementById("otTabReg").onclick=function(){setTab("Reg");};
+  document.getElementById("otTabRules").onclick=function(){setTab("Rules");};
+  document.getElementById("otForm").onsubmit=function(e){
+    e.preventDefault();
+    var st=window.getSadhuState(), fb=document.getElementById("otFeedback");
+    var sid=document.getElementById("otSurg").value, surg=st.surgeons.find(function(x){return x.id===sid;});
+    if(!surg.verified){ fb.className="rounded-xl bg-emergency-light p-3 text-xs font-bold text-emergency-deep"; fb.textContent="Blocked: Surgeon verification is pending. Approve inside Admin Panel."; return; }
+    var room=document.getElementById("otRoom").value, date=document.getElementById("otDate").value, time=document.getElementById("otTime").value, dur=Number(document.getElementById("otDur").value);
+    var s1=mins(time), e1=s1+dur+30;
+    var clash=st.otBookings.find(function(b){ if(b.room!==room||b.date!==date||b.state==="Cancelled"||b.state==="Rejected") return false; var s2=mins(b.startTime), e2=s2+b.durationMinutes+30; return s1<e2 && s2<e1; });
+    if(clash){ fb.className="rounded-xl bg-emergency-light p-3 text-xs font-bold text-emergency-deep"; fb.textContent="Conflict: "+room+" is already booked/held near "+clash.startTime+" (including 30-min sterilisation buffer)."; return; }
+    st.otBookings.unshift({ id:"otb-"+Date.now(), surgeonId:surg.id, surgeonName:surg.name, procedure:document.getElementById("otProc").value, level:document.getElementById("otLevel").value, room:room, date:date, startTime:time, durationMinutes:dur, anaesthesia:"Local", state:"Held" });
+    window.saveSadhuState(st); window.logSadhuActivity("OT Schedule","Held "+room+" on "+date+" at "+time+" ("+surg.name+")");
+    fb.className="rounded-xl bg-brand-light p-3 text-xs font-bold text-brand-deep"; fb.textContent="OT slot held! Visible immediately inside Admin Panel → Surgeons & OT."; refresh();
+  };
+  document.getElementById("otRegPane").onsubmit=function(e){
+    e.preventDefault();
+    var st=window.getSadhuState(), name=document.getElementById("rgName").value;
+    st.surgeons.unshift({ id:"surg-"+Date.now(), name:name, qualification:document.getElementById("rgQual").value, reg:document.getElementById("rgReg").value, specialty:document.getElementById("rgSpec").value, indemnityUntil:document.getElementById("rgInd").value, verified:false });
+    window.saveSadhuState(st); window.logSadhuActivity("Surgeon Portal","New registration: "+name);
+    var m=document.getElementById("rgMsg"); m.textContent="Submitted! Go to Admin Panel (PIN: 1234) → Surgeons & OT to approve privileges."; m.classList.remove("hidden");
+    this.reset(); refresh();
+  };
+  refresh();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Admin Panel | Sadhu Hospital</title>
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body data-prefix="./" class="min-h-screen bg-white text-warm-800 antialiased">
+  <header class="sticky top-0 z-40 border-b border-warm-200/80 bg-white/95 shadow-sm backdrop-blur-md">
+    <div class="bg-brand-dark text-xs text-emerald-100">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-white"><span class="h-1.5 w-1.5 rounded-full bg-saffron"></span>Kachiguda, Hyderabad · Surgery, ICU &amp; Rehabilitation</span>
+          <a data-contact="landline" href="tel:+914029345566" class="hidden hover:text-amber-300 sm:inline">+91 40 2934 5566</a>
+          <a data-contact="mobile" href="tel:+919963225333" class="hidden hover:text-amber-300 md:inline">+91 99632 25333</a>
+        </div>
+        <div class="flex rounded-md border border-white/15 bg-white/10 p-0.5 text-[11px]">
+          <button type="button" data-lang-btn="en" class="rounded bg-saffron px-2 py-0.5 font-bold text-brand-dark">EN</button>
+          <button type="button" data-lang-btn="hi" class="px-2 py-0.5 text-emerald-100 hover:text-white">हिन्दी</button>
+          <button type="button" data-lang-btn="te" class="px-2 py-0.5 text-emerald-100 hover:text-white">తెలుగు</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-3.5 sm:px-6">
+      <a href="./index.html" class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+        <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:48px;height:48px">
+          <img src="./images/sadhu-emblem.png" alt="Sadhu Hospital Emblem" class="h-full w-full object-contain p-0.5" />
+        </div>
+        <div>
+          <div class="text-lg font-extrabold leading-tight tracking-tight text-brand-dark sm:text-xl">Sadhu <span class="text-brand">Hospital</span></div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.14em] text-saffron-deep">Surgery · ICU · Rehab</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 xl:flex" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="home" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Home</a><a href="./about.html" data-i18n="about" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">About</a><a href="./specialties.html" data-i18n="specialties" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Facilities</a><a href="./blog.html" data-i18n="blog" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Blog</a><a href="./contact.html" data-i18n="contact" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Contact</a>
+        <a href="./operate.html" data-i18n="operate" class="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-saffron/40 bg-saffron-soft px-3.5 py-2 text-xs font-bold text-saffron-deep transition hover:bg-saffron hover:text-white">Operate at Sadhu</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <button id="globalSearchBtn" type="button" aria-label="Search" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 hover:bg-brand-light/70">🔍</button>
+        <a href="./emergency.html" data-i18n="emergency" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-emergency px-3.5 py-2.5 text-xs font-bold uppercase tracking-wide text-white shadow-sm hover:bg-emergency-deep sm:inline-flex">Emergency</a>
+        <a href="./book.html" data-i18n="book" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-brand px-4 py-2.5 text-xs font-bold text-white shadow-soft hover:bg-brand-deep md:inline-flex">Book Visit</a>
+        <button id="menuBtn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 xl:hidden" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-warm-200 bg-white xl:hidden">
+      <div class="grid gap-1 px-4 py-4">
+        <a href="./operate.html" class="mb-2 rounded-xl bg-saffron px-4 py-3 text-center text-sm font-bold text-white">Operate at Sadhu (Open OT Slots)</a>
+        <a href="./index.html" data-i18n="home" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Home</a><a href="./about.html" data-i18n="about" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">About</a><a href="./specialties.html" data-i18n="specialties" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Facilities</a><a href="./blog.html" data-i18n="blog" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Blog</a><a href="./contact.html" data-i18n="contact" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Contact</a>
+        <div class="mt-3 grid grid-cols-2 gap-2 border-t border-warm-200 pt-3">
+          <a href="./emergency.html" class="rounded-xl bg-emergency px-3 py-2.5 text-center text-sm font-bold text-white">Emergency</a>
+          <a href="./book.html" class="rounded-xl bg-brand px-3 py-2.5 text-center text-sm font-bold text-white">Book Visit</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchModal" class="modal-backdrop">
+    <div class="w-full max-w-xl overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-warm-200 px-4 py-3">
+        <span>🔍</span>
+        <input id="searchInput" type="text" placeholder="Search departments, treatments or doctors..." class="w-full text-sm outline-none" />
+        <button id="searchClose" type="button" class="rounded-lg px-2 py-1 text-xs font-bold hover:bg-warm-100">✕</button>
+      </div>
+      <div id="searchResults" class="max-h-80 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <main>
+<section class="bg-warm-50 py-10"><div class="mx-auto max-w-7xl px-4 sm:px-6">
+  <div id="adminLock" class="mx-auto max-w-md rounded-3xl border border-warm-200 bg-white p-8 shadow-card">
+    <h1 class="text-center text-2xl font-bold">Hospital Admin Panel</h1>
+    <p class="mt-1 text-center text-xs text-warm-600">Manage doctors, appointments, OT approvals and contact numbers. Blog authoring is isolated on the Developer Panel.</p>
+    <form id="adPinForm" class="mt-6 space-y-4">
+      <div><label class="mb-1 block text-xs font-bold">Staff Role</label><select id="adRole" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"><option>Owner</option><option selected>Admin</option><option>Front desk</option></select></div>
+      <div><label class="mb-1 block text-xs font-bold">Access PIN (Demo: 1234)</label><input id="adPin" type="password" placeholder="Enter 1234" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2.5 text-sm"/></div>
+      <div id="adErr" class="hidden text-xs font-bold text-red-600">Incorrect PIN. Use 1234.</div>
+      <button class="w-full rounded-xl bg-brand py-3 text-sm font-bold text-white">Sign In to Hospital Admin</button>
+    </form>
+  </div>
+
+  <div id="adminApp" class="hidden">
+    <div class="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-warm-200 bg-white p-5 shadow-soft">
+      <div><span id="adRoleBadge" class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Role: Admin</span><h1 class="mt-1 text-2xl font-bold">Sadhu Hospital Operations Panel</h1></div>
+      <button id="adLogout" class="rounded-xl border border-warm-200 px-4 py-2 text-xs font-bold">Lock Session</button>
+    </div>
+
+    <div id="adTabs" class="mt-6 flex flex-wrap gap-2"></div>
+    <div id="adContent" class="mt-6"></div>
+  </div>
+</div></section></main>
+
+  <footer class="border-t border-warm-200 bg-brand-dark pb-20 text-white md:pb-0">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:44px;height:44px"><img src="./images/sadhu-emblem.png" alt="Sadhu Hospital" class="h-full w-full object-contain p-0.5" /></div>
+            <div><div class="text-lg font-bold text-white">Sadhu Hospital</div><div class="text-xs text-emerald-200/80">Surgery · Critical Care · Rehab</div></div>
+          </div>
+          <p class="text-sm leading-relaxed text-emerald-100/80">Dedicated day-care surgical theatres, 24/7 ventilator ICU and integrated rehabilitation in Kachiguda, Hyderabad.</p>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Hospital &amp; Care</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./specialties.html" class="hover:text-white">Surgical Specialties</a></li>
+            <li><a href="./doctors.html" class="hover:text-white">Doctors &amp; Credentials</a></li>
+            <li><a href="./facilities.html" class="hover:text-white">OT, ICU &amp; Virtual View</a></li>
+            <li><a href="./rehabilitation.html" class="hover:text-white">Rehabilitation Department</a></li>
+            <li><a href="./patient-guide.html" class="hover:text-white">Patient Guide &amp; FAQ</a></li>
+            <li><a href="./gallery.html" class="hover:text-white">Hospital Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Portals &amp; Governance</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./operate.html" class="hover:text-white">Operate at Sadhu (Surgeons)</a></li>
+            <li><a href="./book.html" class="hover:text-white">Book an Appointment</a></li>
+            <li><a href="./emergency.html" class="text-red-300 hover:text-red-200">24/7 Emergency &amp; Ambulance</a></li>
+            <li><a href="./admin.html" class="font-bold text-amber-300 hover:text-amber-200">Hospital Admin Panel (PIN: 1234)</a></li>
+            <li><a href="./content-panel.html" class="font-bold text-emerald-200 hover:text-white">Developer Blog Panel (PIN: 5678)</a></li>
+            <li><a href="./legal.html" class="hover:text-white">Privacy, Consent &amp; Patient Rights</a></li>
+          </ul>
+        </div>
+        <div class="space-y-2.5 text-sm text-emerald-100/85">
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Visit &amp; 24/7 Helpline</h3>
+          <div><a data-contact="landline" href="tel:+914029345566" class="font-bold text-white">+91 40 2934 5566</a></div>
+          <div><a data-contact="mobile" href="tel:+919963225333" class="font-bold text-white">+91 99632 25333</a></div>
+          <div><a data-contact="email" href="mailto:sadhuhospitals@gmail.com">sadhuhospitals@gmail.com</a></div>
+          <p class="text-xs leading-relaxed">Kachiguda Station Rd, beside D-Mart, opp. Kumar Theatre, Railway Quarters, Kachiguda, Hyderabad, Telangana 500027</p>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-xs text-emerald-200/75 sm:flex-row">
+        <p>© 2026 Sadhu Hospital, Kachiguda, Hyderabad. All rights reserved.</p>
+        <p>Factual medical information only. No promotional claims or paid referrals.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919963225333" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-[#25D366] px-4 py-3 text-sm font-bold text-white shadow-lg md:inline-flex">WhatsApp</a>
+  <div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-warm-200 bg-white/95 p-2 shadow-lg md:hidden">
+    <a href="tel:+919963225333" class="rounded-xl py-2.5 text-center text-xs font-bold text-brand-deep">Call</a>
+    <a href="https://wa.me/919963225333" target="_blank" class="rounded-xl py-2.5 text-center text-xs font-bold text-[#15803d]">WhatsApp</a>
+    <a href="./book.html" class="rounded-xl bg-brand py-2.5 text-center text-xs font-bold text-white">Book</a>
+  </div>
+
+  <script src="./assets/app.js"></script>
+  <script>
+(function(){
+  var role="Admin", tab="dashboard", apptFilter="All";
+  var TABS=[["dashboard","Dashboard"],["appointments","Appointments"],["ot","Surgeons & OT"],["doctors","Doctors"],["procedures","Procedures"],["contacts","Contact Numbers"],["log","Activity Log"]];
+
+  function render(){
+    var st=window.getSadhuState();
+    document.getElementById("adRoleBadge").textContent="Role: "+role;
+    document.getElementById("adTabs").innerHTML=TABS.map(function(t){return '<button data-t="'+t[0]+'" class="ad-tab rounded-xl px-4 py-2.5 text-xs font-bold '+(t[0]===tab?'bg-brand text-white':'border border-warm-200 bg-white text-warm-800')+'">'+t[1]+'</button>';}).join("");
+    document.querySelectorAll(".ad-tab").forEach(function(b){ b.onclick=function(){ tab=b.dataset.t; render(); }; });
+
+    var c=document.getElementById("adContent");
+    if(tab==="dashboard"){
+      var pend=st.appointments.filter(function(a){return a.status==="Pending";}).length;
+      c.innerHTML='<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">' +
+        '<button id="goPend" class="rounded-2xl border border-amber-300 bg-amber-50 p-5 text-left"><div class="text-xs font-bold text-amber-900">Pending Appointments</div><div class="mt-2 text-3xl font-bold text-amber-800">'+pend+'</div><div class="mt-1 text-[11px] font-semibold text-amber-700">Click to review →</div></button>' +
+        '<div class="rounded-2xl border border-warm-200 bg-white p-5"><div class="text-xs text-warm-600">Total Appointments</div><div class="mt-2 text-3xl font-bold text-brand-deep">'+st.appointments.length+'</div></div>' +
+        '<div class="rounded-2xl border border-warm-200 bg-white p-5"><div class="text-xs text-warm-600">OT Bookings</div><div class="mt-2 text-3xl font-bold text-brand-deep">'+st.otBookings.length+'</div></div>' +
+        '<div class="rounded-2xl border border-warm-200 bg-white p-5"><div class="text-xs text-warm-600">Active Doctors</div><div class="mt-2 text-3xl font-bold text-brand-deep">'+st.doctors.filter(function(d){return d.active;}).length+'</div></div></div>';
+      document.getElementById("goPend").onclick=function(){ apptFilter="Pending"; tab="appointments"; render(); };
+    }
+    else if(tab==="appointments"){
+      var pendCnt=st.appointments.filter(function(a){return a.status==="Pending";}).length;
+      var filters=["All","Pending","Confirmed","Checked-In","Completed","Cancelled"];
+      var list=st.appointments.filter(function(a){return apptFilter==="All"||a.status===apptFilter;});
+      c.innerHTML='<div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><div class="mb-4 flex flex-wrap items-center justify-between gap-3"><div><h2 class="text-lg font-bold">Patient Appointments</h2><div class="mt-2 flex flex-wrap gap-1.5">'+filters.map(function(f){return '<button data-f="'+f+'" class="af-btn rounded-full px-3 py-1 text-[11px] font-bold '+(f===apptFilter?(f==="Pending"?'bg-amber-500 text-white':'bg-brand text-white'):'border border-warm-200 bg-warm-50')+'">'+f+(f==="Pending"?' ('+pendCnt+')':'')+'</button>';}).join("")+'</div></div><button id="expCsv" class="rounded-xl border border-warm-200 px-3.5 py-2 text-xs font-bold">Export CSV</button></div><div class="space-y-3">' +
+        (list.length ? list.map(function(a){return '<div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl p-4 text-xs '+(a.status==="Pending"?'border border-amber-200 bg-amber-50/70':'bg-warm-50')+'"><div><div class="font-bold">'+a.patientName+' · '+a.mobile+' ('+a.reference+')</div><div class="text-warm-600">'+a.specialty+(a.service?' — '+a.service:'')+' · '+a.doctorName+' · '+a.date+' '+a.timeSlot+'</div>'+(a.notes?'<div class="mt-1 text-[11px] text-warm-600">Note: '+a.notes+'</div>':'')+'</div><select data-aid="'+a.id+'" class="st-sel rounded-lg border border-warm-200 bg-white px-2.5 py-1.5 font-bold">'+["Pending","Confirmed","Checked-In","Completed","Cancelled"].map(function(o){return '<option'+(o===a.status?' selected':'')+'>'+o+'</option>';}).join("")+'</select></div>';}).join("") : '<p class="py-6 text-center text-xs text-warm-600">No appointments in '+apptFilter+'.</p>') + '</div></div>';
+      c.querySelectorAll(".af-btn").forEach(function(b){ b.onclick=function(){ apptFilter=b.dataset.f; render(); }; });
+      c.querySelectorAll(".st-sel").forEach(function(s){ s.onchange=function(){ var cur=window.getSadhuState(); cur.appointments.forEach(function(a){if(a.id===s.dataset.aid) a.status=s.value;}); window.saveSadhuState(cur); window.logSadhuActivity(role,"Updated appointment "+s.dataset.aid+" to "+s.value); render(); }; });
+      document.getElementById("expCsv").onclick=function(){
+        var csv=["Ref,Patient,Mobile,Specialty,Doctor,Date,Time,Status"].concat(st.appointments.map(function(a){return '"'+a.reference+'","'+a.patientName+'","'+a.mobile+'","'+a.specialty+'","'+a.doctorName+'","'+a.date+'","'+a.timeSlot+'","'+a.status+'"';})).join("\n");
+        var blob=new Blob([csv],{type:"text/csv"}); var url=URL.createObjectURL(blob); var lk=document.createElement("a"); lk.href=url; lk.download="sadhu-appointments.csv"; lk.click();
+      };
+    }
+    else if(tab==="ot"){
+      var states=["Requested","Held","Approved","Confirmed","In progress","Completed","Rejected","Cancelled","Postponed"];
+      c.innerHTML='<div class="grid gap-6 lg:grid-cols-2"><div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><h2 class="mb-4 text-lg font-bold">Visiting Surgeons &amp; Privileges</h2><div class="space-y-3">'+st.surgeons.map(function(s){return '<div class="flex items-center justify-between rounded-2xl bg-warm-50 p-4 text-xs"><div><div class="font-bold">'+s.name+'</div><div class="text-warm-600">'+s.qualification+' · '+s.reg+'</div><div class="text-warm-600">Indemnity: '+s.indemnityUntil+'</div></div><button data-sid="'+s.id+'" class="v-btn rounded-lg px-3 py-1.5 font-bold '+(s.verified?'bg-brand-light text-brand-deep':'bg-amber-100 text-amber-900')+'">'+(s.verified?'Verified ✓':'Approve Privileges')+'</button></div>';}).join("")+'</div></div><div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><h2 class="mb-4 text-lg font-bold">OT Schedule &amp; Approvals</h2><div class="space-y-3">'+st.otBookings.map(function(b){return '<div class="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-warm-50 p-4 text-xs"><div><div class="font-bold">'+b.room+' · '+b.date+' '+b.startTime+'</div><div class="text-warm-600">'+b.surgeonName+' · '+b.procedure+'</div></div><select data-bid="'+b.id+'" class="ot-sel rounded-lg border border-warm-200 bg-white px-2.5 py-1.5 font-bold">'+states.map(function(o){return '<option'+(o===b.state?' selected':'')+'>'+o+'</option>';}).join("")+'</select></div>';}).join("")+'</div></div></div>';
+      c.querySelectorAll(".v-btn").forEach(function(b){ b.onclick=function(){ if(role==="Front desk") return; var cur=window.getSadhuState(); cur.surgeons.forEach(function(s){if(s.id===b.dataset.sid) s.verified=!s.verified;}); window.saveSadhuState(cur); window.logSadhuActivity(role,"Toggled surgeon privilege "+b.dataset.sid); render(); }; });
+      c.querySelectorAll(".ot-sel").forEach(function(s){ s.onchange=function(){ if(role==="Front desk") return; var cur=window.getSadhuState(); cur.otBookings.forEach(function(b){if(b.id===s.dataset.bid) b.state=s.value;}); window.saveSadhuState(cur); window.logSadhuActivity(role,"Updated OT booking "+s.dataset.bid+" to "+s.value); render(); }; });
+    }
+    else if(tab==="doctors"){
+      c.innerHTML='<div class="space-y-6 rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><form id="addDocForm" class="grid gap-3 rounded-2xl bg-warm-50 p-4 sm:grid-cols-4"><input id="ndName" required placeholder="Doctor name" class="rounded-xl border border-warm-200 bg-white px-3 py-2 text-xs"/><input id="ndQual" placeholder="Qualification" class="rounded-xl border border-warm-200 bg-white px-3 py-2 text-xs"/><input id="ndSpec" placeholder="Specialty" class="rounded-xl border border-warm-200 bg-white px-3 py-2 text-xs"/><button class="rounded-xl bg-brand px-3 py-2 text-xs font-bold text-white">+ Add Doctor</button></form><div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">'+st.doctors.map(function(d){return '<div class="flex items-center justify-between rounded-2xl border border-warm-200 p-3.5 text-xs"><div><div class="font-bold">'+d.name+'</div><div class="text-warm-600">'+d.specialty+'</div></div><button data-did="'+d.id+'" class="dt-btn rounded-lg px-2.5 py-1 font-bold '+(d.active?'bg-brand-light text-brand-deep':'bg-warm-100 text-warm-600')+'">'+(d.active?'Active':'Hidden')+'</button></div>';}).join("")+'</div></div>';
+      document.getElementById("addDocForm").onsubmit=function(e){ e.preventDefault(); var cur=window.getSadhuState(), nm=document.getElementById("ndName").value; cur.doctors.unshift({ id:"doc-"+Date.now(), name:nm, qualification:document.getElementById("ndQual").value||"MBBS, MS", role:"Consultant", specialty:document.getElementById("ndSpec").value||"General Surgery", reg:"TSMC / Pending", languages:["English","Telugu"], days:["Mon","Wed","Fri"], timings:"10:00 AM – 2:00 PM", image:"images/team2.jpeg", active:true }); window.saveSadhuState(cur); window.logSadhuActivity(role,"Added doctor "+nm); render(); };
+      c.querySelectorAll(".dt-btn").forEach(function(b){ b.onclick=function(){ var cur=window.getSadhuState(); cur.doctors.forEach(function(d){if(d.id===b.dataset.did) d.active=!d.active;}); window.saveSadhuState(cur); window.logSadhuActivity(role,"Toggled doctor "+b.dataset.did); render(); }; });
+    }
+    else if(tab==="procedures"){
+      c.innerHTML='<div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><h2 class="mb-4 text-lg font-bold">Show / Hide Procedures Site-Wide</h2><div class="grid gap-3 sm:grid-cols-2">'+st.procedures.map(function(p){return '<div class="flex items-center justify-between rounded-2xl bg-warm-50 p-3.5 text-xs"><div><div class="font-bold">'+p.name+'</div><div class="text-warm-600">'+p.specialties.join(", ")+' · '+p.level+'</div></div><button data-pid="'+p.id+'" class="pv-btn rounded-lg px-3 py-1 font-bold '+(p.visible?'bg-brand-light text-brand-deep':'bg-warm-200')+'">'+(p.visible?'Visible':'Hidden')+'</button></div>';}).join("")+'</div></div>';
+      c.querySelectorAll(".pv-btn").forEach(function(b){ b.onclick=function(){ var cur=window.getSadhuState(); cur.procedures.forEach(function(p){if(p.id===b.dataset.pid) p.visible=!p.visible;}); window.saveSadhuState(cur); window.logSadhuActivity(role,"Toggled procedure "+b.dataset.pid); render(); }; });
+    }
+    else if(tab==="contacts"){
+      c.innerHTML='<form id="ctForm" class="max-w-xl space-y-4 rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><h2 class="text-lg font-bold">Update Hospital Numbers (Updates Entire Site Instantly)</h2><div><label class="mb-1 block text-xs font-bold">Landline</label><input id="ctLand" value="'+st.contacts.landlineDisplay+'" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/></div><div><label class="mb-1 block text-xs font-bold">24/7 Helpline Mobile</label><input id="ctMob" value="'+st.contacts.mobileDisplay+'" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/></div><div><label class="mb-1 block text-xs font-bold">Official Email</label><input id="ctMail" value="'+st.contacts.email+'" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3 py-2.5 text-sm"/></div><div id="ctSaved" class="hidden rounded-xl bg-brand-light p-3 text-xs font-bold text-brand-deep">Saved! Refresh any page to see updated numbers everywhere.</div><button class="rounded-xl bg-brand px-5 py-2.5 text-xs font-bold text-white">Save &amp; Publish Across Website</button></form>';
+      document.getElementById("ctForm").onsubmit=function(e){ e.preventDefault(); var cur=window.getSadhuState(); cur.contacts.landlineDisplay=document.getElementById("ctLand").value; cur.contacts.mobileDisplay=document.getElementById("ctMob").value; cur.contacts.email=document.getElementById("ctMail").value; window.saveSadhuState(cur); window.logSadhuActivity(role,"Updated hospital contacts ("+cur.contacts.landlineDisplay+")"); document.getElementById("ctSaved").classList.remove("hidden"); };
+    }
+    else if(tab==="log"){
+      c.innerHTML='<div class="rounded-3xl border border-warm-200 bg-white p-6 shadow-soft"><h2 class="mb-4 text-lg font-bold">Activity Audit Log</h2><div class="space-y-2 text-xs">'+(st.activityLog||[]).map(function(l){return '<div class="flex flex-wrap justify-between gap-2 rounded-xl bg-warm-50 px-4 py-2.5"><span><strong class="text-brand-deep">'+l.actor+':</strong> '+l.action+'</span><span class="text-warm-600">'+l.timestamp+'</span></div>';}).join("")+'</div></div>';
+    }
+  }
+
+  document.getElementById("adPinForm").onsubmit=function(e){
+    e.preventDefault();
+    if(document.getElementById("adPin").value!=="1234"){ document.getElementById("adErr").classList.remove("hidden"); return; }
+    role=document.getElementById("adRole").value;
+    document.getElementById("adminLock").classList.add("hidden");
+    document.getElementById("adminApp").classList.remove("hidden");
+    render();
+  };
+  document.getElementById("adLogout").onclick=function(){ document.getElementById("adminApp").classList.add("hidden"); document.getElementById("adminLock").classList.remove("hidden"); };
+})();
+</script>
+</body>
+</html>

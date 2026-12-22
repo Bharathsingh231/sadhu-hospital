@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer Content Panel | Sadhu Hospital</title>
+  <link rel="stylesheet" href="./assets/site.css" />
+</head>
+<body data-prefix="./" class="min-h-screen bg-white text-warm-800 antialiased">
+  <header class="sticky top-0 z-40 border-b border-warm-200/80 bg-white/95 shadow-sm backdrop-blur-md">
+    <div class="bg-brand-dark text-xs text-emerald-100">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-white"><span class="h-1.5 w-1.5 rounded-full bg-saffron"></span>Kachiguda, Hyderabad · Surgery, ICU &amp; Rehabilitation</span>
+          <a data-contact="landline" href="tel:+914029345566" class="hidden hover:text-amber-300 sm:inline">+91 40 2934 5566</a>
+          <a data-contact="mobile" href="tel:+919963225333" class="hidden hover:text-amber-300 md:inline">+91 99632 25333</a>
+        </div>
+        <div class="flex rounded-md border border-white/15 bg-white/10 p-0.5 text-[11px]">
+          <button type="button" data-lang-btn="en" class="rounded bg-saffron px-2 py-0.5 font-bold text-brand-dark">EN</button>
+          <button type="button" data-lang-btn="hi" class="px-2 py-0.5 text-emerald-100 hover:text-white">हिन्दी</button>
+          <button type="button" data-lang-btn="te" class="px-2 py-0.5 text-emerald-100 hover:text-white">తెలుగు</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2.5 px-4 py-3.5 sm:px-6">
+      <a href="./index.html" class="flex shrink-0 items-center gap-3 whitespace-nowrap">
+        <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:48px;height:48px">
+          <img src="./images/sadhu-emblem.png" alt="Sadhu Hospital Emblem" class="h-full w-full object-contain p-0.5" />
+        </div>
+        <div>
+          <div class="text-lg font-extrabold leading-tight tracking-tight text-brand-dark sm:text-xl">Sadhu <span class="text-brand">Hospital</span></div>
+          <div class="text-[10px] font-bold uppercase tracking-[0.14em] text-saffron-deep">Surgery · ICU · Rehab</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-1 xl:flex" aria-label="Main navigation">
+        <a href="./index.html" data-i18n="home" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Home</a><a href="./about.html" data-i18n="about" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">About</a><a href="./specialties.html" data-i18n="specialties" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Facilities</a><a href="./blog.html" data-i18n="blog" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Blog</a><a href="./contact.html" data-i18n="contact" class="whitespace-nowrap rounded-lg px-2.5 py-2 text-[13px] font-semibold transition text-warm-700 hover:bg-brand-mist hover:text-brand-deep">Contact</a>
+        <a href="./operate.html" data-i18n="operate" class="ml-1.5 inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-saffron/40 bg-saffron-soft px-3.5 py-2 text-xs font-bold text-saffron-deep transition hover:bg-saffron hover:text-white">Operate at Sadhu</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <button id="globalSearchBtn" type="button" aria-label="Search" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 hover:bg-brand-light/70">🔍</button>
+        <a href="./emergency.html" data-i18n="emergency" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-emergency px-3.5 py-2.5 text-xs font-bold uppercase tracking-wide text-white shadow-sm hover:bg-emergency-deep sm:inline-flex">Emergency</a>
+        <a href="./book.html" data-i18n="book" class="hidden shrink-0 items-center whitespace-nowrap rounded-xl bg-brand px-4 py-2.5 text-xs font-bold text-white shadow-soft hover:bg-brand-deep md:inline-flex">Book Visit</a>
+        <button id="menuBtn" type="button" class="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-warm-200 text-warm-800 xl:hidden" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden border-t border-warm-200 bg-white xl:hidden">
+      <div class="grid gap-1 px-4 py-4">
+        <a href="./operate.html" class="mb-2 rounded-xl bg-saffron px-4 py-3 text-center text-sm font-bold text-white">Operate at Sadhu (Open OT Slots)</a>
+        <a href="./index.html" data-i18n="home" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Home</a><a href="./about.html" data-i18n="about" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">About</a><a href="./specialties.html" data-i18n="specialties" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Specialties</a><a href="./doctors.html" data-i18n="doctors" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Doctors</a><a href="./facilities.html" data-i18n="facilities" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Facilities</a><a href="./blog.html" data-i18n="blog" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Blog</a><a href="./contact.html" data-i18n="contact" class="rounded-lg px-3 py-2.5 text-sm font-semibold text-warm-800 hover:bg-brand-light">Contact</a>
+        <div class="mt-3 grid grid-cols-2 gap-2 border-t border-warm-200 pt-3">
+          <a href="./emergency.html" class="rounded-xl bg-emergency px-3 py-2.5 text-center text-sm font-bold text-white">Emergency</a>
+          <a href="./book.html" class="rounded-xl bg-brand px-3 py-2.5 text-center text-sm font-bold text-white">Book Visit</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="searchModal" class="modal-backdrop">
+    <div class="w-full max-w-xl overflow-hidden rounded-2xl border border-warm-200 bg-white shadow-2xl">
+      <div class="flex items-center gap-3 border-b border-warm-200 px-4 py-3">
+        <span>🔍</span>
+        <input id="searchInput" type="text" placeholder="Search departments, treatments or doctors..." class="w-full text-sm outline-none" />
+        <button id="searchClose" type="button" class="rounded-lg px-2 py-1 text-xs font-bold hover:bg-warm-100">✕</button>
+      </div>
+      <div id="searchResults" class="max-h-80 overflow-y-auto p-4"></div>
+    </div>
+  </div>
+
+  <main>
+<section class="bg-warm-50 py-10"><div class="mx-auto max-w-7xl px-4 sm:px-6">
+  <div id="cpLock" class="mx-auto max-w-md rounded-3xl border border-warm-200 bg-white p-8 shadow-card">
+    <h1 class="text-center text-2xl font-bold">Developer Content Panel</h1>
+    <p class="mt-1 text-center text-xs text-warm-600">Isolated blog workspace. Zero access to patient, appointment or OT surgery data.</p>
+    <form id="cpPinForm" class="mt-6 space-y-4">
+      <div><label class="mb-1 block text-xs font-bold">Developer Access PIN (Demo: 5678)</label><input id="cpPin" type="password" placeholder="Enter 5678" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2.5 text-sm"/></div>
+      <div id="cpErr" class="hidden text-xs font-bold text-red-600">Incorrect PIN. Use 5678.</div>
+      <button class="w-full rounded-xl bg-brand py-3 text-sm font-bold text-white">Sign In to Blog Studio</button>
+    </form>
+  </div>
+
+  <div id="cpApp" class="hidden space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-warm-200 bg-white p-5 shadow-soft">
+      <div><span class="rounded-full bg-brand-light px-2.5 py-0.5 text-[11px] font-bold text-brand-deep">Content Developer Only · Zero Patient Data Access</span><h1 class="mt-1 text-2xl font-bold">Blog &amp; Health Guide Studio</h1></div>
+      <button id="cpLogout" class="rounded-xl border border-warm-200 px-4 py-2 text-xs font-bold">Sign Out</button>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form id="cpNewForm" class="space-y-4 rounded-3xl border border-warm-200 bg-white p-6 shadow-soft lg:col-span-5">
+        <h2 class="text-lg font-bold">Create New Post</h2>
+        <input id="cpTitle" required placeholder="Article title *" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2.5 text-sm"/>
+        <div class="grid grid-cols-2 gap-3">
+          <input id="cpCat" value="Patient Guide" placeholder="Category" class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2 text-xs"/>
+          <select id="cpLang" class="rounded-xl border border-warm-200 bg-warm-50 px-3 py-2 text-xs"><option value="en">English (/en)</option><option value="hi">Hindi (/hi)</option><option value="te">Telugu (/te)</option></select>
+        </div>
+        <input id="cpRev" value="Dr. Krishna (Anaesthesia)" placeholder="Reviewing doctor" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2 text-xs"/>
+        <input id="cpExc" placeholder="SEO meta description / summary" class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2 text-xs"/>
+        <textarea id="cpBody" required rows="5" placeholder="Write factual article paragraphs..." class="w-full rounded-xl border border-warm-200 bg-warm-50 px-3.5 py-2.5 text-sm"></textarea>
+        <label class="flex items-center gap-2 text-xs text-warm-600"><input id="cpMiss" type="checkbox" checked /> Flag “Translation missing for HI / TE”</label>
+        <button class="w-full rounded-xl bg-brand py-3 text-xs font-bold text-white">+ Save as Draft</button>
+      </form>
+      <div class="space-y-4 lg:col-span-7">
+        <h2 class="text-lg font-bold">Editorial Workflow (Draft → Medical Review → Published → Archived / 30-Day Bin)</h2>
+        <div id="cpList" class="space-y-4"></div>
+      </div>
+    </div>
+  </div>
+</div></section></main>
+
+  <footer class="border-t border-warm-200 bg-brand-dark pb-20 text-white md:pb-0">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="flex shrink-0 items-center justify-center overflow-hidden rounded-xl border border-brand/20 bg-white shadow-sm" style="width:44px;height:44px"><img src="./images/sadhu-emblem.png" alt="Sadhu Hospital" class="h-full w-full object-contain p-0.5" /></div>
+            <div><div class="text-lg font-bold text-white">Sadhu Hospital</div><div class="text-xs text-emerald-200/80">Surgery · Critical Care · Rehab</div></div>
+          </div>
+          <p class="text-sm leading-relaxed text-emerald-100/80">Dedicated day-care surgical theatres, 24/7 ventilator ICU and integrated rehabilitation in Kachiguda, Hyderabad.</p>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Hospital &amp; Care</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./specialties.html" class="hover:text-white">Surgical Specialties</a></li>
+            <li><a href="./doctors.html" class="hover:text-white">Doctors &amp; Credentials</a></li>
+            <li><a href="./facilities.html" class="hover:text-white">OT, ICU &amp; Virtual View</a></li>
+            <li><a href="./rehabilitation.html" class="hover:text-white">Rehabilitation Department</a></li>
+            <li><a href="./patient-guide.html" class="hover:text-white">Patient Guide &amp; FAQ</a></li>
+            <li><a href="./gallery.html" class="hover:text-white">Hospital Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Portals &amp; Governance</h3>
+          <ul class="space-y-2.5 text-sm text-emerald-100/85">
+            <li><a href="./operate.html" class="hover:text-white">Operate at Sadhu (Surgeons)</a></li>
+            <li><a href="./book.html" class="hover:text-white">Book an Appointment</a></li>
+            <li><a href="./emergency.html" class="text-red-300 hover:text-red-200">24/7 Emergency &amp; Ambulance</a></li>
+            <li><a href="./admin.html" class="font-bold text-amber-300 hover:text-amber-200">Hospital Admin Panel (PIN: 1234)</a></li>
+            <li><a href="./content-panel.html" class="font-bold text-emerald-200 hover:text-white">Developer Blog Panel (PIN: 5678)</a></li>
+            <li><a href="./legal.html" class="hover:text-white">Privacy, Consent &amp; Patient Rights</a></li>
+          </ul>
+        </div>
+        <div class="space-y-2.5 text-sm text-emerald-100/85">
+          <h3 class="mb-4 text-sm font-semibold uppercase tracking-wider text-emerald-200">Visit &amp; 24/7 Helpline</h3>
+          <div><a data-contact="landline" href="tel:+914029345566" class="font-bold text-white">+91 40 2934 5566</a></div>
+          <div><a data-contact="mobile" href="tel:+919963225333" class="font-bold text-white">+91 99632 25333</a></div>
+          <div><a data-contact="email" href="mailto:sadhuhospitals@gmail.com">sadhuhospitals@gmail.com</a></div>
+          <p class="text-xs leading-relaxed">Kachiguda Station Rd, beside D-Mart, opp. Kumar Theatre, Railway Quarters, Kachiguda, Hyderabad, Telangana 500027</p>
+        </div>
+      </div>
+      <div class="mt-12 flex flex-col justify-between gap-2 border-t border-white/10 pt-6 text-xs text-emerald-200/75 sm:flex-row">
+        <p>© 2026 Sadhu Hospital, Kachiguda, Hyderabad. All rights reserved.</p>
+        <p>Factual medical information only. No promotional claims or paid referrals.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919963225333" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 hidden rounded-full bg-[#25D366] px-4 py-3 text-sm font-bold text-white shadow-lg md:inline-flex">WhatsApp</a>
+  <div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-warm-200 bg-white/95 p-2 shadow-lg md:hidden">
+    <a href="tel:+919963225333" class="rounded-xl py-2.5 text-center text-xs font-bold text-brand-deep">Call</a>
+    <a href="https://wa.me/919963225333" target="_blank" class="rounded-xl py-2.5 text-center text-xs font-bold text-[#15803d]">WhatsApp</a>
+    <a href="./book.html" class="rounded-xl bg-brand py-2.5 text-center text-xs font-bold text-white">Book</a>
+  </div>
+
+  <script src="./assets/app.js"></script>
+  <script>
+(function(){
+  function render(){
+    var st=window.getSadhuState(), list=document.getElementById("cpList");
+    list.innerHTML=st.blogs.map(function(p){
+      return '<div class="rounded-2xl border border-warm-200 bg-white p-5 shadow-soft"><div class="flex flex-wrap items-center gap-2 text-[11px]"><span class="rounded-full bg-brand-light px-2.5 py-0.5 font-bold text-brand-deep">'+p.status+'</span><span class="rounded-full bg-warm-100 px-2.5 py-0.5 font-semibold uppercase">'+p.language+'</span>'+(p.translationMissing?'<span class="rounded-full bg-amber-100 px-2.5 py-0.5 font-semibold text-amber-900">Translation missing</span>':'')+'</div><h3 class="mt-2 text-base font-bold">'+p.title+'</h3><p class="text-xs text-warm-600">Reviewer: '+p.reviewer+' · /blog/'+p.slug+'</p><div class="mt-4 flex flex-wrap gap-2 border-t border-warm-200 pt-3 text-xs">' +
+        '<button data-id="'+p.id+'" data-st="Medical review" class="bp-btn rounded-lg border border-warm-200 px-3 py-1.5 font-semibold">Medical Review</button>' +
+        '<button data-id="'+p.id+'" data-st="Published" class="bp-btn rounded-lg bg-brand px-3 py-1.5 font-bold text-white">Publish</button>' +
+        '<button data-id="'+p.id+'" data-st="Archived" class="bp-btn rounded-lg border border-warm-200 px-3 py-1.5 font-semibold">Archive</button>' +
+        (p.status!=="Deleted" ? '<button data-id="'+p.id+'" data-st="Deleted" class="bp-btn rounded-lg border border-red-200 px-3 py-1.5 font-semibold text-red-700">30-day Bin</button>' : '<button data-id="'+p.id+'" data-st="Draft" class="bp-btn rounded-lg bg-emerald-100 px-3 py-1.5 font-bold text-emerald-900">Restore</button>') +
+        '</div></div>';
+    }).join("");
+    list.querySelectorAll(".bp-btn").forEach(function(b){ b.onclick=function(){ var cur=window.getSadhuState(); cur.blogs.forEach(function(x){if(x.id===b.dataset.id) x.status=b.dataset.st;}); window.saveSadhuState(cur); render(); }; });
+  }
+  document.getElementById("cpPinForm").onsubmit=function(e){ e.preventDefault(); if(document.getElementById("cpPin").value!=="5678"){document.getElementById("cpErr").classList.remove("hidden");return;} document.getElementById("cpLock").classList.add("hidden"); document.getElementById("cpApp").classList.remove("hidden"); render(); };
+  document.getElementById("cpLogout").onclick=function(){ document.getElementById("cpApp").classList.add("hidden"); document.getElementById("cpLock").classList.remove("hidden"); };
+  document.getElementById("cpNewForm").onsubmit=function(e){
+    e.preventDefault();
+    var cur=window.getSadhuState(), title=document.getElementById("cpTitle").value, body=document.getElementById("cpBody").value;
+    cur.blogs.unshift({ id:"b-"+Date.now(), slug:title.toLowerCase().replace(/[^a-z0-9]+/g,"-"), title:title, category:document.getElementById("cpCat").value, language:document.getElementById("cpLang").value, translationMissing:document.getElementById("cpMiss").checked, reviewer:document.getElementById("cpRev").value, date:new Date().toISOString().slice(0,10), readTime:"3 min read", coverImage:"images/homehero3.jpeg", excerpt:document.getElementById("cpExc").value||body.slice(0,140), content:body.split("\n").filter(Boolean), status:"Draft" });
+    window.saveSadhuState(cur); this.reset(); render();
+  };
+})();
+</script>
+</body>
+</html>
